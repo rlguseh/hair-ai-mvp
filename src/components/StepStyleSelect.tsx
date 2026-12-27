@@ -218,6 +218,10 @@ export default function StepStyleSelect({
                     {style.oneLineSummary}
                   </p>
 
+                  <p className="text-[11px] text-rose-800 font-medium line-clamp-1">
+                    여자 시선 포인트: {style.femaleAppealPoint}
+                  </p>
+
                   <div className="flex items-center gap-2 flex-wrap pt-0.5">
                     <span className="inline-flex items-center gap-1 text-[11px] text-neutral-500">
                       <Clock className="w-3 h-3" />

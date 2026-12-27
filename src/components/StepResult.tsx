@@ -145,6 +145,12 @@ export default function StepResult({
           )}
         </div>
         <h2 className="text-lg font-bold text-neutral-900">{styleName}</h2>
+        {selectedStyle && (
+          <p className="text-xs text-rose-800 bg-rose-50/70 border border-rose-100 rounded-lg px-2.5 py-1.5 font-medium">
+            <strong className="font-bold">여자 시선 포인트:</strong>{" "}
+            {selectedStyle.femaleAppealPoint}
+          </p>
+        )}
       </div>
 
       {/* Preset 4-cell lengthSpec mini summary card */}
@@ -412,6 +418,10 @@ export default function StepResult({
           </section>
         )
       )}
+
+      <p className="text-[11px] text-neutral-400 text-center">
+        미용 전문가 일반 원칙 기반 (실제 여성 설문 데이터 연동 예정)
+      </p>
 
       {/* Bottom 2 Action Buttons */}
       <div className="fixed bottom-0 left-0 right-0 z-20 pointer-events-none">

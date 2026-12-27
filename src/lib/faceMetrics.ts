@@ -5,6 +5,7 @@ import type {
   FaceMetrics,
   FaceShape,
   JawAngleEstimate,
+  MidFaceBand,
   NormalizedPoint,
 } from "@/types/hairstyle";
 
@@ -22,6 +23,22 @@ interface LandmarkPoint {
   z?: number;
 }
 
+interface PixelPoint {
+  x: number;
+  y: number;
+}
+
+function toPixelPoint(
+  p: LandmarkPoint,
+  imageWidth: number,
+  imageHeight: number
+): PixelPoint {
+  return {
+    x: p.x * imageWidth,
+    y: p.y * imageHeight,
+  };
+}
+
 function toNormalized(p: LandmarkPoint): NormalizedPoint {
   return {
     x: Number(p.x.toFixed(4)),
@@ -29,10 +46,22 @@ function toNormalized(p: LandmarkPoint): NormalizedPoint {
   };
 }
 
-function dist(a: LandmarkPoint, b: LandmarkPoint, w: number, h: number): number {
-  const dx = (a.x - b.x) * w;
-  const dy = (a.y - b.y) * h;
-  return Math.hypot(dx, dy);
+function distPx(
+  a: LandmarkPoint,
+  b: LandmarkPoint,
+  imageWidth: number,
+  imageHeight: number
+): number {
+  const aPx = toPixelPoint(a, imageWidth, imageHeight);
+  const bPx = toPixelPoint(b, imageWidth, imageHeight);
+  return Math.hypot(aPx.x - bPx.x, aPx.y - bPx.y);
+}
+
+function getMidFaceBand(midRatio: number): MidFaceBand {
+  // Korean male average reference: upper 30.6% / mid 33.7% / lower 35.7%
+  if (midRatio < 30) return "짧은 편";
+  if (midRatio > 37) return "긴 편";
+  return "평균 범위";
 }
 
 function clamp(val: number, min: number, max: number): number {
@@ -142,8 +171,8 @@ async function runMediaPipeMeasurement(
     }
 
     const foreheadTop = landmarks[10];
-    const browCenter = landmarks[9];
-    const noseBase = landmarks[2];
+    const nasion = landmarks[168]; // 비근점
+    const subnasale = landmarks[94]; // 비중격 하단
     const chinBottom = landmarks[152];
     const foreheadLeft = landmarks[54];
     const foreheadRight = landmarks[284];
@@ -152,9 +181,10 @@ async function runMediaPipeMeasurement(
     const jawLeft = landmarks[172];
     const jawRight = landmarks[397];
 
-    const rawUpper = dist(foreheadTop, browCenter, w, h) * 1.12;
-    const rawMid = dist(browCenter, noseBase, w, h);
-    const rawLower = dist(noseBase, chinBottom, w, h);
+    // Pixel-space vertical thirds using 168 (nasion) ~ 94 (subnasale) for mid-face
+    const rawUpper = distPx(foreheadTop, nasion, w, h) * 1.12;
+    const rawMid = distPx(nasion, subnasale, w, h);
+    const rawLower = distPx(subnasale, chinBottom, w, h);
     const totalVertical = rawUpper + rawMid + rawLower;
 
     if (totalVertical <= 1) {
@@ -172,10 +202,11 @@ async function runMediaPipeMeasurement(
     const midRatio = Math.round((rawMid / totalVertical) * 100);
     const lowerRatio = 100 - upperRatio - midRatio;
     const ratioSum = upperRatio + midRatio + lowerRatio;
+    const midFaceBand = getMidFaceBand(midRatio);
 
-    const foreheadW = dist(foreheadLeft, foreheadRight, w, h);
-    const cheekW = dist(cheekLeft, cheekRight, w, h);
-    const jawW = dist(jawLeft, jawRight, w, h);
+    const foreheadW = distPx(foreheadLeft, foreheadRight, w, h);
+    const cheekW = distPx(cheekLeft, cheekRight, w, h);
+    const jawW = distPx(jawLeft, jawRight, w, h);
 
     if (cheekW <= 1) {
       return {
@@ -209,11 +240,11 @@ async function runMediaPipeMeasurement(
     );
 
     const debugLandmarks: DebugLandmarks | null =
-      true
+      process.env.NODE_ENV === "development"
         ? {
             foreheadTop: toNormalized(foreheadTop),
-            browCenter: toNormalized(browCenter),
-            noseBase: toNormalized(noseBase),
+            browCenter: toNormalized(nasion),
+            noseBase: toNormalized(subnasale),
             chinBottom: toNormalized(chinBottom),
             foreheadLeft: toNormalized(foreheadLeft),
             foreheadRight: toNormalized(foreheadRight),
@@ -229,6 +260,7 @@ async function runMediaPipeMeasurement(
         upperRatio,
         midRatio,
         lowerRatio,
+        midFaceBand,
         foreheadWidthRatio,
         cheekWidthRatio,
         jawWidthRatio,

@@ -38,6 +38,7 @@ export interface Hairstyle {
   name: string;
   isTrending: boolean;
   oneLineSummary: string;
+  femaleAppealPoint: string;
   bestFaceShapes: FaceShape[];
   avoidFaceShapes: FaceShape[];
   hairTextureFit: Record<HairTexture, FitLevel>;
@@ -72,10 +73,13 @@ export interface DebugLandmarks {
   jawRight: NormalizedPoint;
 }
 
+export type MidFaceBand = "짧은 편" | "평균 범위" | "긴 편";
+
 export interface FaceMetrics {
   upperRatio: number;
   midRatio: number;
   lowerRatio: number;
+  midFaceBand: MidFaceBand;
   foreheadWidthRatio: number;
   cheekWidthRatio: number;
   jawWidthRatio: number;

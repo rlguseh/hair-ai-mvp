@@ -14,6 +14,7 @@ import type {
   HairTexture,
   HairDensity,
   HairThickness,
+  MidFaceBand,
 } from "@/types/hairstyle";
 import StepProfileInput from "@/components/StepProfileInput";
 import StepAnalysis from "@/components/StepAnalysis";
@@ -55,6 +56,8 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
   );
   const [selectedFaceShape, setSelectedFaceShape] =
     useState<FaceShape>("계란형");
+  const [selectedMidFaceBand, setSelectedMidFaceBand] =
+    useState<MidFaceBand>("평균 범위");
 
   const defaultTrendingId =
     hairstyles.find((s) => s.isTrending)?.id ?? hairstyles[0]?.id ?? null;
@@ -118,6 +121,7 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
 
       setAnalysisResult(data);
       setSelectedFaceShape(data.faceShapeLabel);
+      setSelectedMidFaceBand(measurement.metrics?.midFaceBand ?? "평균 범위");
       if (data.recommendedStyleIds?.[0]) {
         setSelectedStyleId(data.recommendedStyleIds[0]);
       }
@@ -261,6 +265,8 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
               fallbackMessage={fallbackMessage}
               selectedFaceShape={selectedFaceShape}
               onFaceShapeChange={setSelectedFaceShape}
+              selectedMidFaceBand={selectedMidFaceBand}
+              onMidFaceBandChange={setSelectedMidFaceBand}
               hairstyles={hairstyles}
               onSelectRecommendedStyle={(styleId) => {
                 setSelectedStyleId(styleId);
