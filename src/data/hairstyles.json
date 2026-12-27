@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "guile-cut",
+    "name": "가일컷",
+    "oneLineSummary": "한쪽 이마는 드러내고 반대쪽은 자연스럽게 내리는 세련된 비대칭 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "앞머리 한쪽을 가볍게 넘기면 잔머리까지 자연스럽게 섞여 부드러운 인상을 줍니다.",
+        "cons": "넘긴 쪽 뿌리 볼륨이 오후에 쉽게 가라앉아 가르마 라인이 흐트러질 수 있습니다.",
+        "barberTip": "모발이 얇아 볼륨이 꺼지기 쉬우니 숱은 거의 치지 말고, 넘기는 쪽 뿌리 볼륨 펌을 살짝 더해 주세요."
+      },
+      "medium": {
+        "pros": "넘기는 쪽과 내리는 쪽의 무게 균형이 잘 잡혀 드라이만으로도 7:3 실루엣이 안정적입니다.",
+        "cons": "특별히 무너지진 않지만 습한 날에는 스프레이로 가볍게 고정해야 합니다.",
+        "barberTip": "기본 기장 비율을 유지하되 내리는 쪽 앞머리 끝만 1cm 정도 가볍게 텍스처를 내어 연결해 주세요."
+      },
+      "thick": {
+        "pros": "모발에 힘이 있어 한쪽으로 세워 넘긴 가르마 볼륨이 오래 유지됩니다.",
+        "cons": "옆머리와 구레나룻이 바깥으로 뜨기 쉽고, 내리는 앞머리가 무겁게 뭉칠 수 있습니다.",
+        "barberTip": "모발이 두꺼워 옆으로 뜨니 옆·뒷머리 전체 다운펌을 꼼꼼히 누르고, 내리는 앞머리 안쪽 숱을 정리해 주세요."
+      }
+    },
+    "barberScript": "옆머리는 6~9mm 소프트 투블럭 또는 상고로 깔끔하게 치고 전체 다운펌 필수로 진행해주세요. 앞머리는 눈썹선 기장에서 7:3 비율로 한쪽만 올리고 반대쪽은 내릴 수 있게, 뒷머리는 자연스러운 상고로 깔끔하게 연결해 주세요.",
+    "pros": [
+      "이마를 반만 드러내 세련되고 도시적인 인상을 줍니다.",
+      "둥근 얼굴형에 세로 라인을 만들어 얼굴이 갸름해 보입니다.",
+      "캐주얼과 수트 모두에 잘 어울려 활용도가 높습니다."
+    ],
+    "cons": [
+      "드라이로 가르마 볼륨과 한쪽 넘김을 잡는 데 손질 시간이 걸립니다.",
+      "습한 날이나 바람이 불면 넘긴 앞머리가 풀리기 쉽습니다.",
+      "옆머리 다운펌을 3~4주마다 유지해야 깔끔합니다."
+    ],
+    "stylingMinutes": "6~8분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a trendy Korean men's Guile cut: a clean 7:3 asymmetric parted hairstyle where one side of the bangs is swept up and back exposing half the forehead, while the other side falls naturally near the eyebrow, with neatly tapered short sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6~9mm (소프트 투블럭/상고)",
+      "frontTop": "앞머리 눈썹선, 한쪽 올리고 반대쪽 내림",
+      "back": "자연스러운 상고 (깔끔하게 연결)",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (소프트 투블럭/상고)",
+      "앞·윗머리: 앞머리 눈썹선, 한쪽 올리고 반대쪽 내림",
+      "뒷머리: 자연스러운 상고 (깔끔하게 연결)",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "as-perm-6-4",
+    "name": "6:4 애즈펌",
+    "oneLineSummary": "이마가 살짝 비치는 6:4 가르마와 C컬 볼륨의 가장 대중적인 남친룩 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "역삼각형",
+      "하트형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "상",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "C컬 펌으로 뿌리 볼륨을 보강하면 얇은 모발도 풍성하고 부드러운 애즈 라인이 살아납니다.",
+        "cons": "과한 숱치기 시 앞머리가 갈라져 이마가 휑해 보일 수 있고 펌 유지력이 다소 짧습니다.",
+        "barberTip": "얇은 모발이라 숱을 치지 말고, 가르마 뿌리 쪽만 탄력 있게 C컬이 잡히도록 롯드를 한 단계 작게 말아주세요."
+      },
+      "medium": {
+        "pros": "털어 말리기만 해도 6:4 가르마와 안으로 말리는 C컬이 가장 자연스럽게 형성됩니다.",
+        "cons": "한 달 반 이상 지나면 앞머리 기장이 길어져 컬이 눈 쪽으로 처질 수 있습니다.",
+        "barberTip": "기본 기장대로 눈을 살짝 스치는 길이에 맞춰 자연스러운 굵기의 C컬 애즈펌으로 진행해 주세요."
+      },
+      "thick": {
+        "pros": "컬이 한 번 잡히면 볼륨이 잘 죽지 않고 힘 있게 유지됩니다.",
+        "cons": "모발이 뻣뻣해 C컬이 부하게 뻗거나 옆머리가 붕 떠서 얼굴이 커 보일 수 있습니다.",
+        "barberTip": "굵고 뜨는 모발이므로 옆·뒷머리 다운펌으로 실루엣을 확실히 눌러주고, 컬이 부하지 않게 굵은 롯드로 릴랙스하게 말아주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm로 하얗지 않게 정리하고 뜨는 부분은 다운펌 해주세요. 앞머리는 눈썹선~눈 위 기장에 6:4 가르마로 이마가 살짝 보이는 자연스러운 C컬 애즈펌 들어가고, 뒷머리는 뒷볼륨을 살린 낮은~중간 상고로 부탁드립니다.",
+    "pros": [
+      "이마를 과하게 드러내지 않아 부담 없이 부드러운 인상을 줍니다.",
+      "펌 시술 후 털어 말리기만 해도 기본 볼륨이 살아납니다.",
+      "넓은 이마나 M자 이마를 자연스럽게 커버해 줍니다."
+    ],
+    "cons": [
+      "모발이 얇거나 숱이 적으면 오후에 볼륨이 처질 수 있습니다.",
+      "펌이 풀리면 앞머리가 눈을 찌르기 쉬워 1.5~2개월 주기로 관리가 필요합니다.",
+      "습기에 의해 컬이 과하게 뭉칠 수 있습니다."
+    ],
+    "stylingMinutes": "4~6분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's 6:4 As Perm: soft natural C-curl waves parted 6:4 with light volume at the roots, bangs curving inward so a small triangle of the forehead peeks through, and neat softly tapered sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "9~12mm (하얗지 않게)",
+      "frontTop": "눈썹선~눈 위 (6:4 가르마)",
+      "back": "뒷볼륨 살린 낮은~중간 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (하얗지 않게)",
+      "앞·윗머리: 눈썹선~눈 위 (6:4 가르마)",
+      "뒷머리: 뒷볼륨 살린 낮은~중간 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "parted-perm-5-5",
+    "name": "5:5 가르마펌",
+    "oneLineSummary": "중앙 가르마와 풍성한 S·C컬이 어우러져 부드럽고 감성적인 분위기의 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "각진형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "긴형",
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "가볍게 흐르는 여리여리한 5:5 웨이브가 감성적인 분위기를 극대화합니다.",
+        "cons": "정수리 가르마 볼륨이 죽으면 양옆이 쫙 달라붙어 빈약해 보이기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 뿌리 펌을 중앙 가르마 양옆에 추가하고, 가벼운 무스나 볼륨 스프레이가 먹힐 수 있게 층만 살짝 내주세요."
+      },
+      "medium": {
+        "pros": "코끝~광대 라인에서 S컬이 자연스럽게 꺾여 얼굴 윤곽을 부드럽게 감쌉니다.",
+        "cons": "가르마 방향을 자주 바꿔 말리지 않으면 중앙 선이 고정되어 볼륨이 줄어들 수 있습니다.",
+        "barberTip": "무게감을 유지하면서 광대 라인에서 부드럽게 뒤로 넘어가도록 C컬과 S컬을 믹스해 주세요."
+      },
+      "thick": {
+        "pros": "풍성한 모량과 굵은 웨이브가 어우러져 묵직하고 존재감 있는 스타일이 됩니다.",
+        "cons": "컬이 너무 강하면 삼각김밥처럼 옆으로 부풀고 뻣뻣하게 뻗칠 수 있습니다.",
+        "barberTip": "두꺼운 모발이라 과하게 부풀지 않도록 안쪽 모량을 가볍게 감량하고, 열펌이나 약한 S컬로 차분하게 흐름만 잡아주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm로 라인을 자연스럽게 정리하고 뜨면 다운펌 같이 해주세요. 앞머리는 눈썹 아래~눈 윗선 기장을 남기고 5:5 중앙 가르마가 넘어가도록 굵은 C·S컬 믹스 펌, 뒷머리는 무게감을 살짝 남긴 상고로 정리해 주세요.",
+    "pros": [
+      "광대와 턱선의 각진 느낌을 부드럽게 중화시켜 줍니다.",
+      "어느 정도 기장이 있어 펌 유지력이 비교적 좋은 편입니다.",
+      "분위기 있고 감성적인 이미지를 연출하기 좋습니다."
+    ],
+    "cons": [
+      "얼굴이 긴 편이면 세로 비율이 더 강조되어 보일 수 있습니다.",
+      "기장이 길어지는 동안 눈 찌름과 더부룩함을 견뎌야 합니다.",
+      "뿌리 볼륨이 죽으면 초라해 보일 수 있어 드라이가 중요합니다."
+    ],
+    "stylingMinutes": "5~7분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's 5:5 middle-parted perm: balanced center-parted medium-length hair with soft voluminous S-waves framing both sides of the temples and cheekbones, and neatly trimmed lower sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "9~12mm (라인 정리)",
+      "frontTop": "눈썹 아래~눈 윗선",
+      "back": "무게감 살짝 있는 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (라인 정리)",
+      "앞·윗머리: 눈썹 아래~눈 윗선",
+      "뒷머리: 무게감 살짝 있는 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "see-through-dandy-cut",
+    "name": "시스루 댄디컷",
+    "isTrending": true,
+    "oneLineSummary": "이마가 은은하게 비치는 가벼운 앞머리로 훈훈하고 깔끔한 동안 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "하트형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "하"
+    },
+    "hairThicknessFit": {
+      "thin": "상",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "모발 자체가 가늘어 억지로 숱을 치지 않아도 자연스러운 시스루 앞머리 결이 연출됩니다.",
+        "cons": "이마 땀이나 유분에 앞머리가 금방 뭉쳐 갈라질 수 있고 윗머리 볼륨이 쉽게 꺼집니다.",
+        "barberTip": "모발이 얇아 앞머리가 휑해질 수 있으니 앞머리 숱은 거의 치지 말고, 윗머리만 드라이로 살리기 좋게 가볍게 층을 내주세요."
+      },
+      "medium": {
+        "pros": "가장 이상적인 시스루 농도를 맞추기 쉬워 깔끔한 훈남 이미지를 줍니다.",
+        "cons": "3~4주마다 앞머리 길이를 다듬어야 눈을 찌르지 않고 시스루 느낌이 유지됩니다.",
+        "barberTip": "눈썹을 살짝 덮는 기장에 끝부분만 가볍게 질감 처리를 넣어 이마가 은은히 비치게 해주세요."
+      },
+      "thick": {
+        "pros": "앞머리 가닥들이 뭉치지 않고 선명한 라인을 유지하며 떨어집니다.",
+        "cons": "모발이 두꺼워 시스루 느낌이 답답해지기 쉽고 옆머리가 붕 떠서 바가지 머리처럼 보일 수 있습니다.",
+        "barberTip": "두꺼운 모발이 무겁게 뭉치지 않도록 앞머리 안쪽 숱을 정교하게 덜어내고, 옆·뒷머리 다운펌으로 슬림하게 눌러주세요."
+      }
+    },
+    "barberScript": "옆머리는 12mm 내외로 자연스럽게 연결해 치고 다운펌 권장대로 눌러주세요. 앞머리는 눈썹을 살짝 덮는 기장에서 이마가 은은하게 비치는 시스루 느낌으로, 뒷머리는 뭉치지 않는 가벼운 상고로 정리 부탁드립니다.",
+    "pros": [
+      "긴 얼굴형이나 넓은 이마를 자연스럽게 커버해 비율이 좋아 보입니다.",
+      "어려 보이고 깔끔한 호감형 인상을 주기 쉽습니다.",
+      "가르마를 타지 않아도 되어 손질 난이도가 낮습니다."
+    ],
+    "cons": [
+      "강한 곱슬모는 매직이나 볼륨매직 없이 깔끔한 시스루 질감이 나오기 어렵습니다.",
+      "땀이나 유분, 습기에 앞머리가 금방 떡지거나 갈라질 수 있습니다.",
+      "3~4주만 지나도 앞머리가 무거워져 주기적인 컷트가 필요합니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's see-through dandy cut: neat layered straight-to-softly-curved hair with airy, wispy bangs resting just below the eyebrows so the forehead subtly peeks through, and clean short tapered sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "12mm 내외 (자연 연결)",
+      "frontTop": "눈썹 살짝 덮음 (이마 비치게)",
+      "back": "뒷머리 뭉치지 않는 상고",
+      "downPerm": "권장"
+    },
+    "orderChecklist": [
+      "옆머리: 12mm 내외 (자연 연결)",
+      "앞·윗머리: 눈썹 살짝 덮음 (이마 비치게)",
+      "뒷머리: 뒷머리 뭉치지 않는 상고",
+      "다운펌: 권장"
+    ]
+  },
+  {
+    "id": "ivy-league-cut",
+    "name": "아이비리그컷",
+    "oneLineSummary": "짧은 옆머리와 세워 올린 앞머리로 단정하고 남성적인 매력의 클래식 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형",
+      "역삼각형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "하",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "매우 가볍고 산뜻해 보이며 왁스 소량으로도 방향을 잡기 쉽습니다.",
+        "cons": "힘없이 가라앉는 얇은 모발은 세운 앞머리가 금방 무너지고 두피가 비쳐 보일 수 있습니다.",
+        "barberTip": "모발이 얇아 세우기 어렵고 두피가 비칠 수 있으니 윗머리를 너무 짧게 자르지 말고 4~5cm 기장을 남긴 뒤 매트 파우더·스프레이로 고정하기 좋게 정리해 주세요."
+      },
+      "medium": {
+        "pros": "앞머리를 살짝 세워 올리기 딱 좋은 탄력을 지녀 손질이 빠르고 단정합니다.",
+        "cons": "자라면서 옆머리 라인이 지저분해지므로 2~3주 주기의 정리가 필요합니다.",
+        "barberTip": "옆 페이드와 윗머리 연결감을 깔끔히 맞추고 앞머리만 세울 수 있도록 살짝 길게 남겨주세요."
+      },
+      "thick": {
+        "pros": "모발에 탄탄한 힘이 있어 앞머리를 세웠을 때 하루 종일 무너지지 않습니다.",
+        "cons": "옆머리가 뻗치고 윗머리가 고슴도치처럼 뜨기 쉬워 다운펌이 필수입니다.",
+        "barberTip": "굵고 뜨는 모발이라 옆머리는 짧게 페이드 후 다운펌을 꼭 진행하고, 윗머리는 왁스가 잘 먹히게 텍스처 컷으로 끝을 가볍게 쳐주세요."
+      }
+    },
+    "barberScript": "옆머리는 6~9mm 깔끔한 상고/페이드로 올리고 다운펌 필수로 눌러주세요. 앞머리·윗머리는 약 3~5cm의 세우기 가능한 짧은 기장으로 텍스처 처리하고, 뒷머리는 높지 않은 깔끔한 상고로 마무리해 주세요.",
+    "pros": [
+      "샴푸와 건조가 매우 빠르고 여름철에도 쾌적합니다.",
+      "이마를 시원하게 드러내 신뢰감 있고 남성적인 인상을 줍니다.",
+      "둥근 얼굴형에 상단 높이를 더해 샤프해 보입니다."
+    ],
+    "cons": [
+      "직모가 너무 뻗치면 왁스나 포마드, 스프레이 없이는 앞머리가 내려옵니다.",
+      "2~3주마다 옆머리를 다듬어야 실루엣이 무너지지 않습니다.",
+      "이마 라인(M자 등)이 그대로 노출됩니다."
+    ],
+    "stylingMinutes": "4~6분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Ivy League cut: very short cleanly faded sides and back, short textured top with the front bangs styled neatly upward and slightly to the side with natural matte texture. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6~9mm (깔끔한 상고/페이드)",
+      "frontTop": "앞머리 세우기 가능한 짧은 기장 (약 3~5cm)",
+      "back": "높지 않은 깔끔한 상고",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (깔끔한 상고/페이드)",
+      "앞·윗머리: 앞머리 세우기 가능한 짧은 기장 (약 3~5cm)",
+      "뒷머리: 높지 않은 깔끔한 상고",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "drop-cut",
+    "name": "드롭컷",
+    "oneLineSummary": "앞머리 양끝이 자연스럽게 떨어지는 짧은 컷으로 아이비리그컷보다 부드러운 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "하트형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "양끝이 이마로 자연스럽게 떨어져 M자 이마를 가려주면서도 가벼운 느낌을 줍니다.",
+        "cons": "중앙 포인트로 세우는 부분의 힘이 부족해 오후에 전체가 내려앉기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 중앙 세우는 부분의 숱은 남기고, 컬크림이나 가벼운 매트 왁스로 띄우기 좋게 기장 차이를 조절해 주세요."
+      },
+      "medium": {
+        "pros": "중앙은 살짝 뜨고 양쪽 코너는 떨어지는 드롭 라인이 가장 선명하게 잡힙니다.",
+        "cons": "앞머리가 조금만 자라도 드롭 라인의 경계가 흐려집니다.",
+        "barberTip": "중앙과 양쪽 코너의 기장 연결을 부드럽게 이어주고 손질이 쉽도록 가벼운 질감을 넣어주세요."
+      },
+      "thick": {
+        "pros": "짧은 기장에서도 중앙 볼륨이 힘 있게 살아있어 남자답고 또렷한 핏이 나옵니다.",
+        "cons": "옆머리와 앞머리 코너가 이마에 붙지 않고 붕 뜰 수 있습니다.",
+        "barberTip": "모발이 두꺼워 코너와 옆머리가 뜰 수 있으니 옆머리 다운펌과 함께 앞머리 양쪽 코너도 살짝 눌러주는 부분 다운펌을 해주세요."
+      }
+    },
+    "barberScript": "옆머리는 6~9mm 소프트 페이드로 정리하고 다운펌 필수로 진행해주세요. 앞머리는 눈썹 위 기장에서 중앙만 살짝 길게 세우고 양옆은 짧게 떨어지는 드롭 라인으로, 뒷머리는 깔끔하게 떨어지는 상고로 컷트해 주세요.",
+    "pros": [
+      "아이비리그컷보다 M자 이마나 헤어라인 커버력이 좋습니다.",
+      "짧은 기장이면서도 너무 세 보이지 않고 트렌디합니다.",
+      "매트 왁스 소량만 발라도 모양이 쉽게 잡힙니다."
+    ],
+    "cons": [
+      "직모는 앞머리 중앙이 뜨지 않도록 다운펌이나 드라이가 필요할 수 있습니다.",
+      "자라면서 앞머리 라인이 금방 지저분해져 3주 주기로 커트해야 합니다.",
+      "스타일 변화의 폭이 좁습니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Drop cut: short cleanly tapered sides, short textured top where the center front lifts slightly while the left and right corners of the bangs drop softly toward the temples. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6~9mm (소프트 페이드)",
+      "frontTop": "중앙 살짝 길고 양옆은 짧게 (눈썹 위)",
+      "back": "깔끔하게 떨어지는 상고",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (소프트 페이드)",
+      "앞·윗머리: 중앙 살짝 길고 양옆은 짧게 (눈썹 위)",
+      "뒷머리: 깔끔하게 떨어지는 상고",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "french-crop-cut",
+    "name": "프렌치 크롭컷",
+    "oneLineSummary": "짧고 일자 느낌의 앞머리를 앞으로 내려 개성 있고 단단한 인상을 주는 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형",
+      "각진형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "하",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "앞머리 크롭 라인이 이마에 차분히 달라붙어 뻗치지 않습니다.",
+        "cons": "숱과 두께가 부족하면 일자 앞머리가 갈라지고 이마가 훤히 비쳐 빈약해 보입니다.",
+        "barberTip": "모발이 얇아 앞머리가 비어 보일 수 있으니 앞머리 숱을 절대 치지 말고 일자 라인의 두께감을 최대한 보존해 주세요."
+      },
+      "medium": {
+        "pros": "적당한 밀도와 텍스처가 어우러져 가장 균형 잡힌 크롭컷 실루엣이 나옵니다.",
+        "cons": "앞머리가 조금만 길어도 투박한 매력이 줄어 3주마다 다듬는 것이 좋습니다.",
+        "barberTip": "윗머리에 거친 텍스처를 넣고 앞머리는 이마 중간 위쪽에 맞춰 깔끔히 정리해 주세요."
+      },
+      "thick": {
+        "pros": "밀도 높은 일자 앞머리 라인이 선명하게 살아나 강렬하고 모던한 인상을 줍니다.",
+        "cons": "모발이 뻣뻣해 앞머리가 앞으로 붕 뜨거나 옆머리가 벌어지기 쉽습니다.",
+        "barberTip": "두꺼운 모발이라 앞머리가 들뜨지 않게 전체 크롭 다운펌을 꼼꼼히 눌러주고, 윗머리 뭉침을 풀도록 질감 커트를 해주세요."
+      }
+    },
+    "barberScript": "옆머리는 6~9mm 투블럭 또는 상고로 치고 다운펌 필수로 눌러주세요. 앞머리는 이마 1/2~2/3 지점에 일자보다 살짝 질감이 살아나는 크롭 라인으로, 뒷머리는 짧고 단정한 상고로 연결해 주세요.",
+    "pros": [
+      "앞머리가 이마를 일부 가려 긴 얼굴형 보완에 좋습니다.",
+      "아침 손질이 매우 빠르고 왁스만 살짝 발라도 스타일이 완성됩니다.",
+      "개성 있고 스트릿·모던한 무드를 연출합니다."
+    ],
+    "cons": [
+      "직모가 앞으로 뻗치면 붕 뜰 수 있어 크롭 다운펌이 거의 필수입니다.",
+      "둥근 얼굴형은 얼굴이 더 동그랗고 넓어 보일 수 있습니다.",
+      "모발이 조금만 자라도 앞머리 라인이 무너져 유지 주기가 짧습니다."
+    ],
+    "stylingMinutes": "2~4분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's French crop cut: short faded sides, choppy textured crown pushed forward, and short blunt textured bangs resting across the upper forehead. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6~9mm (투블럭 또는 상고)",
+      "frontTop": "이마 1/2~2/3 지점 (일자보다 살짝 질감)",
+      "back": "짧고 단정한 상고",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (투블럭 또는 상고)",
+      "앞·윗머리: 이마 1/2~2/3 지점 (일자보다 살짝 질감)",
+      "뒷머리: 짧고 단정한 상고",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "leaf-cut",
+    "name": "리프컷",
+    "isTrending": true,
+    "oneLineSummary": "나뭇잎처럼 얼굴선을 따라 흐르는 장발 기장의 내추럴하고 분위기 있는 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "각진형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "긴형",
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "모발이 가늘고 부드러워 나뭇잎처럼 하늘하늘 뒤로 넘어가는 흐름이 예쁘게 표현됩니다.",
+        "cons": "볼륨이 꺼져 얼굴에 딱 달라붙을 수 있고 뒷머리 끝이 너무 가늘어져 빈약해 보일 수 있습니다.",
+        "barberTip": "얇은 모발이므로 뒷머리 끝을 너무 가볍게 날리지 말고, 전체적인 공기감과 뒤로 흐르는 볼륨을 위해 루즈한 리프펌을 함께 추천합니다."
+      },
+      "medium": {
+        "pros": "적당한 무게감과 가벼운 층이 조화를 이루어 가장 완성도 높은 리프 라인이 나옵니다.",
+        "cons": "습하거나 바람이 부는 날에는 앞머리 갈래가 흐트러질 수 있습니다.",
+        "barberTip": "귀를 반쯤 덮는 길이감에 맞춰 뒤로 흐르는 레이어드 층을 자연스럽게 연결해 주세요."
+      },
+      "thick": {
+        "pros": "풍성한 모량 덕분에 머리가 길어져도 묵직하고 고급스러운 실루엣을 유지합니다.",
+        "cons": "옆머리와 뒷머리가 뻣뻣하게 뻗쳐 더부룩하고 무거워 보일 수 있습니다.",
+        "barberTip": "굵은 모발이 뭉쳐서 답답해 보이지 않도록 안쪽 질감과 모량을 충분히 정리하고, 옆머리는 다운펌으로 차분히 눌러주세요."
+      }
+    },
+    "barberScript": "옆머리는 밀지 말고 귀 위를 덮는 기장을 유지해 뜨는 구레나룻만 선택적으로 다운펌 해주세요. 앞머리는 코끝~광대선 기장으로 뒤로 흐르는 층을 내고, 뒷머리는 목선을 덮되 뭉치지 않게 가볍게 레이어드해 주세요.",
+    "pros": [
+      "귀와 목선을 감싸 고급스럽고 분위기 있는 이미지를 만듭니다.",
+      "각진 턱선이나 광대를 부드럽게 가려줍니다.",
+      "옆머리를 짧게 밀지 않아 잦은 이발 없이도 비교적 오래 유지됩니다."
+    ],
+    "cons": [
+      "기르는 과정에서 거지존을 지나야 하며, 여름에는 덥고 답답할 수 있습니다.",
+      "직모는 흐름이 안 잡혀 리프펌을 함께 해야 손질이 편합니다.",
+      "잘못 손질하면 지저분하거나 느끼해 보일 수 있어 볼륨·오일 마무리가 필요합니다."
+    ],
+    "stylingMinutes": "6~9분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Leaf cut: medium-long layered hair parted softly in the middle with feathered strands flowing backward like leaves along the temples, covering the upper ears and lightly framing the nape. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "귀 위 덮는 기장 유지",
+      "frontTop": "코끝~광대선 (뒤로 흐르는 층)",
+      "back": "목선 덮되 뭉치지 않게 가볍게",
+      "downPerm": "선택"
+    },
+    "orderChecklist": [
+      "옆머리: 귀 위 덮는 기장 유지",
+      "앞·윗머리: 코끝~광대선 (뒤로 흐르는 층)",
+      "뒷머리: 목선 덮되 뭉치지 않게 가볍게",
+      "다운펌: 선택"
+    ]
+  },
+  {
+    "id": "shadow-perm",
+    "name": "쉐도우펌",
+    "isTrending": true,
+    "oneLineSummary": "자연스러운 S컬과 볼륨감으로 얼굴에 입체감을 더하는 댄디 기반 펌 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "하트형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "상",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "S컬의 입체감이 얇고 힘없는 모발의 볼륨 부족을 가장 효과적으로 채워줍니다.",
+        "cons": "과한 숱치기를 하면 컬이 푸석하게 날리고 펌이 한 달 만에 풀릴 수 있습니다.",
+        "barberTip": "얇은 모발이라 숱을 치지 말고 볼륨감이 오래가도록 롯드 크기를 약간 작게 잡아 탄력 있게 말아주세요."
+      },
+      "medium": {
+        "pros": "컬이 뭉치지도 부풀지도 않고 적당한 그림자 음영이 생겨 데일리 손질이 가장 편합니다.",
+        "cons": "머리가 자라면 컬이 아래로 처져 눈썹을 덮고 무거워질 수 있습니다.",
+        "barberTip": "기본 눈썹 덮는 기장에서 자연스러운 S컬이 교차되도록 쉐도우펌 와인딩을 진행해 주세요."
+      },
+      "thick": {
+        "pros": "컬의 탄력이 강해 샴푸 후 에센스만 발라도 볼륨과 웨이브가 뚜렷합니다.",
+        "cons": "모발이 두꺼워 S컬이 과하게 들어가면 머리가 부해지고 뻣뻣한 웨이브가 될 수 있습니다.",
+        "barberTip": "두꺼운 모발이므로 컬이 너무 강하게 뭉치지 않게 굵은 롯드로 릴랙스하게 말고, 옆·뒷머리 다운펌으로 부피를 줄여주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm로 자연스럽게 정리하고 뜨면 다운펌 해주세요. 앞머리는 컬 감안 1~2cm 여유를 두어 눈썹을 덮는 기장으로 S컬 쉐도우펌을 넣고, 뒷머리는 볼륨을 살린 자연스러운 상고로 맞춰주세요.",
+    "pros": [
+      "숱이 적거나 정수리 볼륨이 죽는 직모에 풍성한 볼륨을 줍니다.",
+      "컬이 과하지 않아 데일리로 무난하게 소화할 수 있습니다.",
+      "드라이 후 에센스나 컬크림만 발라도 모양이 유지됩니다."
+    ],
+    "cons": [
+      "습도가 높은 장마철에는 컬이 부스스하게 풀리거나 뭉칠 수 있습니다.",
+      "숱이 아주 많은 편이면 머리가 전체적으로 커 보일 수 있습니다.",
+      "1.5~2개월마다 펌 리터치나 커트가 필요합니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Shadow perm: soft, voluminous S-curl waves layered naturally from the crown down to eyebrow-length bangs with subtle depth and shadow between curls, and neat tapered sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "9~12mm (자연스러운 정리)",
+      "frontTop": "눈썹 덮는 기장 (컬 감안 1~2cm 여유)",
+      "back": "볼륨 살린 자연스러운 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (자연스러운 정리)",
+      "앞·윗머리: 눈썹 덮는 기장 (컬 감안 1~2cm 여유)",
+      "뒷머리: 볼륨 살린 자연스러운 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "spin-swallow-perm",
+    "name": "스핀스왈로펌",
+    "oneLineSummary": "거칠고 입체적인 텍스처 컬로 시크하고 개성 넘치는 스트릿 무드 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형",
+      "각진형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "하"
+    },
+    "hairThicknessFit": {
+      "thin": "상",
+      "medium": "상",
+      "thick": "하"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "꼬임이 있는 거친 컬 덕분에 얇고 힘없는 직모도 볼륨이 두 배 이상 풍성해 보입니다.",
+        "cons": "모발이 약해 펌 약제에 의한 건조함과 손상이 생기기 쉬워 트리트먼트가 필요합니다.",
+        "barberTip": "얇은 모발이므로 약제 손상을 줄이는 단백질 케어와 함께 숱은 치지 말고 꼬임 컬 위주로 볼륨을 만들어 주세요."
+      },
+      "medium": {
+        "pros": "거친 스핀 컬과 부드러운 쉐도우 느낌의 균형이 잘 맞아 가장 세련된 핏이 나옵니다.",
+        "cons": "건조할 때 왁스나 컬크림을 바르지 않으면 끝이 부스스해 보일 수 있습니다.",
+        "barberTip": "윗머리는 스핀스왈로로, 앞머리 끝은 너무 날리지 않게 소프트 스핀스왈로 느낌으로 믹스해 주세요."
+      },
+      "thick": {
+        "pros": "강렬하고 선이 굵은 스트릿 무드를 연출할 수 있습니다.",
+        "cons": "두껍고 뻣뻣한 모발에 스핀스왈로를 걸면 사자머리처럼 과하게 부풀고 제어가 어렵습니다.",
+        "barberTip": "모발이 두꺼워 폭발하듯 부풀 수 있으니 윗머리 숱을 충분히 덜어내고, 앞머리는 일반 쉐도우 컬로 눌러 강도를 조절해 주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm로 라인을 정리하고 다운펌으로 눌러주세요. 앞머리·윗머리는 눈썹선~눈 위 기장에 불규칙한 텍스처가 살아나는 스핀스왈로펌으로, 뒷머리는 뜨지 않게 정리한 상고로 부탁드립니다.",
+    "pros": [
+      "직모나 힘없는 모발에도 확실한 볼륨과 텍스처가 생깁니다.",
+      "아침에 털어 말리고 컬크림·왁스만 발라도 스타일이 금방 잡힙니다.",
+      "유니크하고 남자다운 개성이 돋보입니다."
+    ],
+    "cons": [
+      "곱슬모에 시술하면 너무 부스스하고 지저분해 보일 수 있습니다.",
+      "단정한 정장이나 보수적인 직장 분위기에는 다소 튈 수 있습니다.",
+      "모발 손상도가 일반 펌보다 높아 트리트먼트 관리가 필요합니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Spin Swallow perm: edgy, tousled, spiky-yet-soft irregular twisted curls with rich matte texture across the crown and eyebrow-length bangs, paired with clean short sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "9~12mm (라인 정리)",
+      "frontTop": "눈썹선~눈 위 (불규칙 텍스처)",
+      "back": "뜨지 않게 정리한 상고",
+      "downPerm": "권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (라인 정리)",
+      "앞·윗머리: 눈썹선~눈 위 (불규칙 텍스처)",
+      "뒷머리: 뜨지 않게 정리한 상고",
+      "다운펌: 권장"
+    ]
+  },
+  {
+    "id": "slick-back-pomade",
+    "name": "슬릭백/포마드",
+    "oneLineSummary": "깔끔하게 빗어 넘긴 앞머리와 정갈한 가르마로 클래식하고 젠틀한 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형",
+      "역삼각형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "하",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "모발이 부드러워 포마드만 발라도 뒤로 빗어 넘기기가 수월합니다.",
+        "cons": "힘없이 가라앉고 포마드 유분에 머리카락이 뭉쳐 두피가 휑하게 비칠 수 있습니다.",
+        "barberTip": "얇은 모발이라 유분 많은 포마드보다 가벼운 수성 포마드나 드라이 볼륨이 잘 살도록 윗머리 숱을 건드리지 말고 길이를 넉넉히 남겨주세요."
+      },
+      "medium": {
+        "pros": "2:8 가르마 볼륨과 매끈한 슬릭백 라인이 가장 클래식하게 완성됩니다.",
+        "cons": "드라이로 뿌리 방향을 잡지 않고 제품만 바르면 오후에 앞머리가 떨어질 수 있습니다.",
+        "barberTip": "2:8 가르마가 깔끔히 갈라지도록 라인을 정리하고 뒤로 넘기기 좋게 끝 질감만 정리해 주세요."
+      },
+      "thick": {
+        "pros": "모발 밀도와 힘이 좋아 빗어 넘겼을 때 빈틈없이 묵직하고 젠틀한 실루엣이 나옵니다.",
+        "cons": "뻗치는 힘이 강해 옆머리가 솟구치고 앞머리가 앞으로 다시 쏟아질 수 있습니다.",
+        "barberTip": "굵고 뻗치는 모발이므로 옆·뒷머리 다운펌은 물론 윗머리도 뒤로 넘어가는 방향 잡는 펌(포마드 펌)을 함께 하시는 걸 추천합니다."
+      }
+    },
+    "barberScript": "옆머리는 3~6mm 페이드 또는 클래식 상고로 치고 옆머리 다운펌 필수로 진행해주세요. 윗머리는 2:8 가르마로 뒤로 넘길 수 있는 중간 이상 기장을 남기고, 뒷머리는 깔끔하게 올린 상고/테이퍼로 정리해 주세요.",
+    "pros": [
+      "수트, 비즈니스 미팅, 격식 있는 자리에서 가장 신뢰감을 줍니다.",
+      "이목구비가 또렷해 보이고 깔끔한 남성미를 강조합니다.",
+      "포마드와 빗만 있으면 정돈된 실루엣을 만들기 쉽습니다."
+    ],
+    "cons": [
+      "드라이로 뿌리 방향을 잡고 포마드·스프레이로 고정하는 데 시간이 걸립니다.",
+      "모발이 강하게 앞으로 뻗치는 직모는 펌 없이는 넘기기가 어렵습니다.",
+      "제품 사용 후 꼼꼼한 샴푸가 필요합니다."
+    ],
+    "stylingMinutes": "7~10분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a classic Korean men's slick-back pomade style: cleanly faded short sides, neat 2:8 side part with the top hair smoothly combed back and to the side with a subtle healthy sheen, fully revealing the forehead. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "3~6mm (페이드/클래식 상고)",
+      "frontTop": "뒤로 넘길 수 있는 중간 이상 기장",
+      "back": "깔끔하게 올린 상고/테이퍼",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 3~6mm (페이드/클래식 상고)",
+      "앞·윗머리: 뒤로 넘길 수 있는 중간 이상 기장",
+      "뒷머리: 깔끔하게 올린 상고/테이퍼",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "pillar-cut",
+    "name": "필러컷",
+    "oneLineSummary": "가일컷보다 가볍고 숏한 기장으로 앞머리 볼륨과 세로감을 살린 트렌디 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "짧은 기장이라 가벼운 레이어드 결이 자연스럽게 살아납니다.",
+        "cons": "앞머리 뿌리를 세우는 힘이 약해 시간이 지나면 이마로 주저앉을 수 있습니다.",
+        "barberTip": "얇은 모발이므로 앞머리 기장을 너무 무겁지 않게 조절하고, 뿌리 볼륨을 고정할 수 있도록 매트 왁스와 스프레이 사용을 염두에 두고 컷트해 주세요."
+      },
+      "medium": {
+        "pros": "가벼운 텍스처와 적당한 고정력이 공존해 샤프한 필러컷 실루엣을 쉽게 잡습니다.",
+        "cons": "기장이 짧아 3~4주 간격으로 커트를 해야 핏이 흐트러지지 않습니다.",
+        "barberTip": "중앙과 한쪽 앞머리를 가볍게 띄워 세울 수 있게 거친 레이어드 질감을 살려주세요."
+      },
+      "thick": {
+        "pros": "짧게 세운 앞머리 볼륨이 탄탄하게 유지되어 얼굴이 훨씬 입체적으로 보입니다.",
+        "cons": "옆머리가 뜨고 앞머리 가닥들이 뻣뻣하게 뭉칠 수 있습니다.",
+        "barberTip": "두꺼운 모발이라 옆머리는 6mm 상고 후 다운펌으로 누르고, 윗머리는 가닥이 잘 갈라지도록 텍스처 숱 정리를 꼼꼼히 해주세요."
+      }
+    },
+    "barberScript": "옆머리는 6~9mm로 옆선이 슬림하게 붙도록 치고 다운펌 필수로 해주세요. 앞머리는 눈썹 위~눈썹선 기장에 뾰족한 텍스처로 세울 수 있게 자르고, 뒷머리는 목선을 가볍게 정리하는 세미 상고로 부탁드립니다.",
+    "pros": [
+      "가일컷보다 기장이 짧아 여름철에도 가볍고 손질이 빠릅니다.",
+      "둥근 얼굴형을 입체적이고 샤프하게 보완해 줍니다.",
+      "내린 머리와 올린 머리의 중간 느낌으로 부담 없이 시도하기 좋습니다."
+    ],
+    "cons": [
+      "직모는 앞머리 뿌리가 쉽게 주저앉아 볼륨 펌이 필요할 수 있습니다.",
+      "기장이 짧아 3~4주마다 커트를 해줘야 핏이 유지됩니다.",
+      "바람이나 습기에 앞머리 세팅이 무너질 수 있습니다."
+    ],
+    "stylingMinutes": "4~6분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's Pillar cut: short cleanly tapered sides, lightly layered short top with textured bangs lifted at the root and slightly parted so the forehead partially shows, creating a sharp, airy silhouette. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6~9mm (옆선 슬림하게)",
+      "frontTop": "눈썹 위~눈썹선 (뾰족한 텍스처)",
+      "back": "목선 가볍게 정리 (세미 상고)",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (옆선 슬림하게)",
+      "앞·윗머리: 눈썹 위~눈썹선 (뾰족한 텍스처)",
+      "뒷머리: 목선 가볍게 정리 (세미 상고)",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "textured-cut",
+    "name": "텍스처 컷",
+    "isTrending": true,
+    "oneLineSummary": "가닥가닥 살아있는 질감과 가벼운 레이어로 꾸안꾸 매력을 살린 내추럴 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "긴형",
+      "하트형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "모발이 가벼워 약간의 에센스나 컬크림만 발라도 가닥가닥 결이 잘 보입니다.",
+        "cons": "숱을 과하게 치면 끝부분이 너무 날려 휑해 보이고 볼륨이 죽기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 슬라이싱으로 숱을 과하게 치지 말고, 끝부분만 포인트 컷으로 가벼운 질감을 내주세요."
+      },
+      "medium": {
+        "pros": "질감이 가장 입체적으로 살아나 꾸안꾸 내추럴 무드를 손쉽게 연출할 수 있습니다.",
+        "cons": "습한 날에는 가닥 질감이 풀려 일반 댄디컷처럼 뭉쳐 보일 수 있습니다.",
+        "barberTip": "눈썹 라인에 맞춰 가닥이 자연스럽게 떨어지도록 슬라이싱 질감 처리를 균일하게 넣어주세요."
+      },
+      "thick": {
+        "pros": "두꺼운 모발의 무거움을 덜어내면서 가닥마다 탄력 있는 텍스처가 선명하게 살아납니다.",
+        "cons": "질감 정리가 부족하면 무겁고 뻗치는 빗자루 느낌이 날 수 있습니다.",
+        "barberTip": "모발이 두꺼워 뭉치기 쉬우니 윗머리 안쪽 숱을 충분히 정리해 가닥을 분리하고, 옆머리 다운펌으로 실루엣을 슬림하게 맞춰주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm로 자연스럽게 연결하고 뜨면 다운펌 진행해주세요. 앞머리는 눈썹~눈썹 살짝 아래 기장에 가벼운 층과 가닥 질감을 살리고, 뒷머리는 뒷통수 볼륨을 살린 상고로 컷트해 주세요.",
+    "pros": [
+      "머리 숱이 많아 답답해 보이는 모발을 가볍고 시원하게 정리합니다.",
+      "왁스나 오일을 가볍게 발라 손으로 털어주면 자연스럽게 스타일링됩니다.",
+      "과하지 않은 꾸안꾸 스타일로 데일리 활용도가 높습니다."
+    ],
+    "cons": [
+      "완전 직모는 질감이 밋밋해 보일 수 있어 가벼운 텍스처 펌이 필요할 수 있습니다.",
+      "숱을 너무 많이 치면 머리가 날리거나 부스스해 보일 수 있습니다.",
+      "습한 날에는 가닥 질감이 뭉쳐 보일 수 있습니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's textured cut: neatly tapered short sides, airy layered top with distinct piecey texture and light choppy bangs resting near the eyebrows for an effortless natural look. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "9~12mm (자연스러운 연결)",
+      "frontTop": "눈썹~눈썹 살짝 아래 (가벼운 층)",
+      "back": "뒷통수 볼륨 살린 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (자연스러운 연결)",
+      "앞·윗머리: 눈썹~눈썹 살짝 아래 (가벼운 층)",
+      "뒷머리: 뒷통수 볼륨 살린 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "soft-mohawk",
+    "name": "소프트 모히칸(숏 텍스처)",
+    "oneLineSummary": "짧은 옆머리와 중앙으로 모이는 경쾌한 탑 볼륨으로 활동적인 에너지의 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "짧은 기장이라 무거움 없이 중앙으로 모으기 편합니다.",
+        "cons": "가느다란 모발은 중앙 탑 볼륨이 금세 가라앉아 뾰족한 핏이 무너지기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 중앙 탑 기장을 너무 짧게 밀지 말고 드라이 후 스프레이로 고정하기 좋게 가볍게만 다듬어 주세요."
+      },
+      "medium": {
+        "pros": "중앙으로 모이는 샤프한 능선과 짧은 옆머리 대비가 가장 깔끔하게 잡힙니다.",
+        "cons": "2~3주만 지나도 옆머리가 자라 실루엣이 둥글어집니다.",
+        "barberTip": "중앙 능선이 자연스럽게 솟아오르도록 좌우 연결을 깔끔하게 숏 텍스처로 쳐주세요."
+      },
+      "thick": {
+        "pros": "짧고 힘 있는 모발 특성상 중앙 탑 볼륨이 제품 소량으로도 아주 잘 섭니다.",
+        "cons": "옆머리가 3~6mm에서도 뻗치기 쉬워 다운펌 없이는 옆이 부해 보일 수 있습니다.",
+        "barberTip": "두꺼운 모발이라 옆·뒷머리는 다운펌으로 확실히 누르고, 중앙 윗머리는 왁스 뭉침이 없도록 텍스처 컷으로 가볍게 정리해 주세요."
+      }
+    },
+    "barberScript": "옆머리는 6mm 내외 부드러운 그라데이션으로 치고 옆머리 다운펌 필수로 눌러주세요. 윗머리는 중앙 4~6cm에서 양옆으로 점진적으로 짧아지게 자르고, 뒷머리는 깔끔하고 짧은 상고로 연결해 주세요.",
+    "pros": [
+      "손질 시간이 매우 짧고 운동이나 야외 활동 시에도 깔끔합니다.",
+      "시선이 중앙 상단으로 모여 둥근 얼굴형을 갸름하게 보완합니다.",
+      "건강하고 활동적이며 남자다운 인상을 줍니다."
+    ],
+    "cons": [
+      "모발이 자라면 옆머리가 금방 지저분해져 2~3주마다 정리가 필요합니다.",
+      "얼굴이 긴 편이면 세로 길이가 더 길어 보일 수 있습니다.",
+      "스타일이 짧아 다른 머리로 기르는 데 시간이 걸립니다."
+    ],
+    "stylingMinutes": "2~4분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's soft mohawk short texture cut: very short faded sides, short textured top styled subtly upward toward the center ridge with a clean, athletic, sharp silhouette. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "6mm 내외 (부드러운 그라데이션)",
+      "frontTop": "중앙 4~6cm, 양옆 점진적으로 짧게",
+      "back": "깔끔하고 짧은 상고",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6mm 내외 (부드러운 그라데이션)",
+      "앞·윗머리: 중앙 4~6cm, 양옆 점진적으로 짧게",
+      "뒷머리: 깔끔하고 짧은 상고",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "hippie-wave-perm",
+    "name": "히피/웨이브 펌",
+    "oneLineSummary": "뿌리부터 살아나는 탄력 있는 웨이브로 자유분방하고 개성 있는 감성 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "각진형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형",
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "상",
+      "medium": "상",
+      "thick": "하"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "얇고 볼륨 없는 모발에 뿌리부터 탱글한 웨이브가 들어가 가장 풍성하고 패셔너블해집니다.",
+        "cons": "컬이 풀리면서 부스스해질 수 있어 수분 에센스나 컬크림을 꾸준히 발라줘야 합니다.",
+        "barberTip": "얇은 모발이므로 숱을 치지 말고, 뿌리부터 웨이브가 탱글하게 살아나도록 얇은 롯드로 꼼꼼히 와인딩해 주세요."
+      },
+      "medium": {
+        "pros": "탄력 있는 웨이브 굵기가 잘 유지되어 젖은 상태에 컬크림만 발라도 완성도가 높습니다.",
+        "cons": "기장이 길어질수록 목 뒤와 귀 주변이 덥수룩해 보일 수 있습니다.",
+        "barberTip": "광대~코끝 기장을 유지하면서 뿌리부터 일정한 S·히피 웨이브가 나오도록 말아주세요."
+      },
+      "thick": {
+        "pros": "굵은 컬이 선명하고 존재감 있게 자리 잡습니다.",
+        "cons": "모발이 두꺼워 뿌리부터 히피펌을 하면 머리 크기가 지나치게 커지고 부풀어 관리가 매우 힘듭니다.",
+        "barberTip": "두꺼운 모발이라 과하게 부풀 위험이 크므로 안쪽 모량을 충분히 덜어내고, 뿌리 쪽은 한 톤 눌러주는 루즈 히피 웨이브로 조절해 주세요."
+      }
+    },
+    "barberScript": "옆머리는 12mm 이상 기장을 유지하고 뜨는 구레나룻만 선택적으로 다운펌 해주세요. 앞머리는 강한 컬을 감안해 눈 아래~코선 기장으로 길게 남긴 뒤 뿌리부터 히피 웨이브 펌을 말고, 뒷머리는 목선을 덮는 레이어드 기장으로 정리해 주세요.",
+    "pros": [
+      "모발이 가늘고 숱이 적은 분도 확실한 볼륨감을 얻을 수 있습니다.",
+      "젖은 상태에서 컬크림만 바르고 자연 건조해도 스타일이 완성됩니다.",
+      "독보적이고 패셔너블한 개성을 연출할 수 있습니다."
+    ],
+    "cons": [
+      "머리 크기가 커 보일 수 있어 숱이 많거나 둥근 얼굴형은 주의가 필요합니다.",
+      "습기에 따라 컬이 부스스하게 부풀 수 있어 수분 에센스 관리가 필수입니다.",
+      "자칫 정돈되지 않아 보일 수 있어 복장 스타일과 조화가 중요합니다."
+    ],
+    "stylingMinutes": "3~5분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's hippie wave perm: medium-length hair with defined, springy curls and waves starting from the roots, framing the forehead and temples in a relaxed, artistic textured silhouette. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "12mm 이상 (기장 유지)",
+      "frontTop": "눈 아래~코선 (강한 컬 감안 길게)",
+      "back": "목선 덮는 레이어드 기장",
+      "downPerm": "선택"
+    },
+    "orderChecklist": [
+      "옆머리: 12mm 이상 (기장 유지)",
+      "앞·윗머리: 눈 아래~코선 (강한 컬 감안 길게)",
+      "뒷머리: 목선 덮는 레이어드 기장",
+      "다운펌: 선택"
+    ]
+  },
+  {
+    "id": "comma-hair",
+    "name": "쉼표머리",
+    "isTrending": true,
+    "oneLineSummary": "앞머리 한쪽이 쉼표 모양으로 안쪽을 감싸며 부드럽고 댄디한 무드를 주는 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "하트형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "모발이 가벼워 앞머리를 둥글게 말아 넣는 쉼표 곡선이 깔끔하게 잡힙니다.",
+        "cons": "시간이 지나면 쉼표 모양의 뿌리 볼륨이 풀려 앞머리가 처지기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 앞머리 숱을 치지 말고, 쉼표 컬이 유지되도록 앞머리 포인트 펌과 뿌리 볼륨을 더해 주세요."
+      },
+      "medium": {
+        "pros": "이마를 적당히 드러내면서 안으로 감기는 쉼표 곡선이 가장 뚜렷하고 안정적으로 유지됩니다.",
+        "cons": "고데기나 드라이로 쉼표 방향을 잡아주는 손질이 필요합니다.",
+        "barberTip": "6:4 또는 7:3 가르마를 기준으로 한쪽 앞머리가 눈썹 위로 안쪽을 감싸듯 떨어지게 기장을 맞춰주세요."
+      },
+      "thick": {
+        "pros": "앞머리 선이 또렷하게 잡혀 카메라나 실물에서 존재감이 확실합니다.",
+        "cons": "모발이 뻣뻣해 쉼표 모양으로 부드럽게 구부러지지 않고 직선으로 뻗칠 수 있습니다.",
+        "barberTip": "굵고 뻗치는 모발이므로 옆머리 다운펌을 진행하고, 앞머리가 부드럽게 안으로 말리도록 C컬 펌과 끝 질감 정리를 해주세요."
+      }
+    },
+    "barberScript": "옆머리는 9~12mm 소프트 투블럭으로 정리하고 뜨면 다운펌 해주세요. 앞머리는 눈썹~눈 위 기장에서 한쪽이 안쪽 C컬 쉼표 모양으로 감기게 다듬고, 뒷머리는 단정한 볼륨 상고로 연결해 주세요.",
+    "pros": [
+      "이마가 부분적으로 드러나 답답하지 않으면서 부드러운 인상을 줍니다.",
+      "로맨틱하고 댄디한 분위기로 데이트나 모임 룩에 잘 어울립니다.",
+      "둥근 얼굴형에 세로 비대칭 포인트를 주어 갸름해 보입니다."
+    ],
+    "cons": [
+      "아침마다 드라이나 고데기로 쉼표 곡선을 잡아줘야 합니다.",
+      "바람이나 습기에 앞머리 곡선이 쉽게 풀려 스프레이 고정이 필요합니다.",
+      "기장이 짧아지거나 너무 길어지면 쉼표 형태가 어색해집니다."
+    ],
+    "stylingMinutes": "5~8분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's comma hair: a neat 6:4 parted hairstyle where one side of the bangs curves smoothly inward in a soft C-shaped comma arc over the forehead while the other side sweeps neatly back, paired with clean tapered sides. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "9~12mm (소프트 투블럭)",
+      "frontTop": "눈썹~눈 위 (한쪽 C컬 안쪽으로)",
+      "back": "단정한 볼륨 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 9~12mm (소프트 투블럭)",
+      "앞·윗머리: 눈썹~눈 위 (한쪽 C컬 안쪽으로)",
+      "뒷머리: 단정한 볼륨 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "soft-mullet",
+    "name": "소프트 멀릿",
+    "isTrending": true,
+    "oneLineSummary": "과하지 않은 뒷머리 기장과 가벼운 옆선 연결로 트렌디하고 개성 있는 스타일",
+    "bestFaceShapes": [
+      "계란형",
+      "각진형",
+      "역삼각형"
+    ],
+    "avoidFaceShapes": [
+      "긴형",
+      "둥근형"
+    ],
+    "hairTextureFit": {
+      "직모": "중",
+      "반곱슬": "상",
+      "곱슬": "중"
+    },
+    "hairThicknessFit": {
+      "thin": "중",
+      "medium": "상",
+      "thick": "중"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "뒷머리가 무겁지 않고 목선을 따라 가볍고 뾰족하게 뻗어 세련된 느낌을 줍니다.",
+        "cons": "뒷머리 끝이 너무 가늘어져 쥐 파먹은 듯 빈약해 보일 수 있고 윗볼륨이 죽기 쉽습니다.",
+        "barberTip": "얇은 모발이므로 뒷머리 기장을 남길 때 끝 숱을 과하게 날리지 말고, 윗머리 볼륨감이 살도록 레이어를 조절해 주세요."
+      },
+      "medium": {
+        "pros": "윗머리 볼륨과 목선 뒷머리 흐름이 자연스럽게 연결되어 부담 없는 데일리 멀릿이 됩니다.",
+        "cons": "자라면서 뒷머리가 목에 닿아 뻗치기 쉬우므로 드라이 방향 정리가 필요합니다.",
+        "barberTip": "옆머리는 깔끔히 누르되 뒷머리는 목선을 살짝 덮는 정도로 과하지 않게 층을 내어 연결해 주세요."
+      },
+      "thick": {
+        "pros": "뒷머리 라인의 존재감이 뚜렷해 개성 있고 힙한 실루엣이 살아납니다.",
+        "cons": "옆머리와 뒷목 라인이 두껍게 뭉치면 덥수룩하고 촌스러워 보일 수 있습니다.",
+        "barberTip": "두꺼운 모발이라 옆머리는 다운펌으로 확실히 눌러 슬림하게 만들고, 뒷머리는 무겁게 뭉치지 않도록 안쪽 질감 정리를 꼼꼼히 해주세요."
+      }
+    },
+    "barberScript": "옆머리는 귀 위만 6~9mm로 깔끔하게 치고 옆머리 다운펌 필수로 눌러주세요. 앞머리는 눈썹선 기장에 윗머리 텍스처를 살리고, 뒷머리(네이프)는 목선을 따라 길게 유지해 소프트 멀릿 실루엣으로 컷트해 주세요.",
+    "pros": [
+      "뒷목 라인이 살아나 옆모습과 뒷모습 실루엣이 트렌디합니다.",
+      "과거의 과한 울프컷과 달리 일상에서도 부담 없이 소화 가능합니다.",
+      "각진 턱선이나 넓은 목선을 자연스럽게 커버해 줍니다."
+    ],
+    "cons": [
+      "옷깃이나 목에 뒷머리가 닿아 바깥으로 뻗치기 쉽습니다.",
+      "여름철에는 뒷목이 덥고 답답하게 느껴질 수 있습니다.",
+      "정돈하지 않고 방치하면 금방 지저분한 장발처럼 보입니다."
+    ],
+    "stylingMinutes": "4~7분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a Korean men's soft mullet: neatly tapered and pressed short sides, textured layered top with light bangs near the eyebrows, and slightly longer feathered hair at the nape gently framing the neck without looking overly extreme. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "lengthSpec": {
+      "side": "6~9mm (귀 위만 깔끔하게)",
+      "frontTop": "앞머리 눈썹선, 윗머리 텍스처",
+      "back": "뒷머리(네이프) 목선 따라 길게 유지",
+      "downPerm": "필수"
+    },
+    "orderChecklist": [
+      "옆머리: 6~9mm (귀 위만 깔끔하게)",
+      "앞·윗머리: 앞머리 눈썹선, 윗머리 텍스처",
+      "뒷머리: 뒷머리(네이프) 목선 따라 길게 유지",
+      "다운펌: 필수"
+    ]
+  },
+  {
+    "id": "crew-cut",
+    "name": "크루컷",
+    "oneLineSummary": "짧은 페이드 옆머리와 단정한 짧은 윗머리로 깔끔하고 남성적인 매력을 주는 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "둥근형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "긴형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "하",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "손질이 거의 필요 없고 땀이나 바람에도 흐트러짐이 없습니다.",
+        "cons": "모발이 얇고 숱이 적으면 짧은 윗머리 사이로 두피가 훤히 비쳐 보일 수 있습니다.",
+        "barberTip": "모발이 얇아 두피가 비칠 수 있으므로 윗머리를 너무 짧게 치지 말고 2.5~3cm 정도 여유를 두고 깔끔하게 연결해 주세요."
+      },
+      "medium": {
+        "pros": "두상 라인이 매끈하게 드러나며 왁스 소량만으로도 단정한 핏이 완성됩니다.",
+        "cons": "2~3주마다 옆 페이드를 정리해야 깔끔한 크루컷 라인이 유지됩니다.",
+        "barberTip": "옆·뒷머리 페이드를 자연스럽게 올리고 앞머리 끝만 살짝 세울 수 있게 정리해 주세요."
+      },
+      "thick": {
+        "pros": "모발 밀도가 높아 두피 비침 없이 꽉 차고 단단한 남성적 실루엣이 나옵니다.",
+        "cons": "직모·두꺼운 모발은 옆머리가 삐죽삐죽 뻗쳐 보이기 쉽습니다.",
+        "barberTip": "굵고 뜨는 모발이므로 옆·뒷머리는 짧게 페이드 후 다운펌을 살짝 넣거나 더 타이트하게 밀어 뻗침을 잡아주세요."
+      }
+    },
+    "barberScript": "옆머리는 3~6mm 자연스러운 페이드로 연결하고 직모가 뜨면 다운펌 해주세요. 윗머리는 2~4cm 기장에 앞쪽만 살짝 길게 세울 수 있게 남기고, 뒷머리는 짧고 단단한 상고로 마무리해 주세요.",
+    "pros": [
+      "샴푸와 건조가 1~2분 내로 끝나 관리가 압도적으로 편합니다.",
+      "깔끔하고 신뢰감 있으며 운동선수처럼 건강한 인상을 줍니다.",
+      "모자나 헬멧을 써도 스타일이 망가지지 않습니다."
+    ],
+    "cons": [
+      "두상 모양과 이마 헤어라인이 그대로 노출됩니다.",
+      "모발이 금방 자라 2~3주마다 주기적인 이발이 필요합니다.",
+      "스타일 변형이 어려워 기르기 전까지 비슷한 느낌으로 지내야 합니다."
+    ],
+    "stylingMinutes": "1~3분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a clean men's crew cut: tightly faded short sides and back tapering smoothly into a neat, uniform short top (about 2-3 cm) with the front edge slightly lifted for a sharp, athletic look. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "3~6mm (자연스러운 페이드)",
+      "frontTop": "윗머리 2~4cm (앞쪽 살짝 길게)",
+      "back": "짧고 단단한 상고",
+      "downPerm": "뜨면 권장"
+    },
+    "orderChecklist": [
+      "옆머리: 3~6mm (자연스러운 페이드)",
+      "앞·윗머리: 윗머리 2~4cm (앞쪽 살짝 길게)",
+      "뒷머리: 짧고 단단한 상고",
+      "다운펌: 뜨면 권장"
+    ]
+  },
+  {
+    "id": "buzz-cut",
+    "name": "버즈컷",
+    "oneLineSummary": "전체적으로 아주 짧게 밀어 두상과 이목구비를 강조하는 미니멀하고 강렬한 숏컷",
+    "bestFaceShapes": [
+      "계란형",
+      "각진형"
+    ],
+    "avoidFaceShapes": [
+      "둥근형",
+      "긴형",
+      "역삼각형"
+    ],
+    "hairTextureFit": {
+      "직모": "상",
+      "반곱슬": "상",
+      "곱슬": "상"
+    },
+    "hairThicknessFit": {
+      "thin": "하",
+      "medium": "상",
+      "thick": "상"
+    },
+    "thicknessNotes": {
+      "thin": {
+        "pros": "별도 드라이나 제품 없이도 항상 일정한 깔끔함을 유지할 수 있습니다.",
+        "cons": "모발이 얇고 밀도가 낮으면 짧게 밀었을 때 두피가 휑하게 드러나 보일 수 있습니다.",
+        "barberTip": "모발이 얇아 두피가 비치기 쉬우므로 3~6mm 이하로 너무 짧게 밀지 말고 9~12mm 정도로 살짝 길이를 남겨 밀도를 확보해 주세요."
+      },
+      "medium": {
+        "pros": "고른 밀도와 매끈한 두상 라인이 돋보여 미니멀하고 세련된 핏이 나옵니다.",
+        "cons": "이주 정도만 지나도 옆머리가 자라 지저분해 보여 잦은 정리가 필요합니다.",
+        "barberTip": "윗머리는 9mm, 옆·뒷머리는 3~6mm 페이드로 그라데이션을 주어 밋밋하지 않게 정리해 주세요."
+      },
+      "thick": {
+        "pros": "풍성하고 촘촘한 모발 밀도 덕분에 두피 비침 없이 가장 멋스러운 버즈컷이 됩니다.",
+        "cons": "머리가 자라면서 옆머리가 밤송이처럼 빳빳하게 뻗치기 쉽습니다.",
+        "barberTip": "굵은 모발이라 자랄 때 옆이 뜨지 않도록 옆 라인을 페이드로 깔끔히 쳐내고 이마 헤어라인(라인업)을 또렷하게 잡아주세요."
+      }
+    },
+    "barberScript": "옆머리는 3~6mm(또는 전체 클리퍼)로 밀고 다운펌은 불필요합니다. 앞·윗머리는 두상에 맞춰 전체 6~12mm 내외로 고르게 조절하고, 뒷머리는 자연스러운 테이퍼드/페이드로 깔끔히 라인업해 주세요.",
+    "pros": [
+      "아침 손질 시간이 0분에 가까워 가장 실용적입니다.",
+      "이목구비가 뚜렷해 보이고 강인하고 미니멀한 패셔너블함을 줍니다.",
+      "탈수·건조가 즉각적이라 운동이나 야외 활동에 최적화되어 있습니다."
+    ],
+    "cons": [
+      "두상 굴곡이나 얼굴형 단점이 가려지지 않고 그대로 드러납니다.",
+      "겨울철에는 보온이 약하고 2주마다 관리하지 않으면 밤송이처럼 보입니다.",
+      "다시 다른 스타일로 기르는 데 상당한 시간이 걸립니다."
+    ],
+    "stylingMinutes": "0~1분",
+    "englishPromptTemplate": "Change only the person's hairstyle to a sharp men's buzz cut: uniformly ultra-short clipped hair (around 9mm on top) with clean tapered short sides and a crisp, natural hairline. Keep the exact same face, facial features, skin tone, expression, lighting, background, and clothing.",
+    "isTrending": false,
+    "lengthSpec": {
+      "side": "3~6mm (또는 전체 클리퍼)",
+      "frontTop": "전체 6~12mm 내외 (두상 맞춰 조절)",
+      "back": "자연스러운 테이퍼드/페이드",
+      "downPerm": "불필요"
+    },
+    "orderChecklist": [
+      "옆머리: 3~6mm (또는 전체 클리퍼)",
+      "앞·윗머리: 전체 6~12mm 내외 (두상 맞춰 조절)",
+      "뒷머리: 자연스러운 테이퍼드/페이드",
+      "다운펌: 불필요"
+    ]
+  }
+]
