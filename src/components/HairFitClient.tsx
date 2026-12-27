@@ -42,6 +42,10 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
   const [isAnalyzing, setIsAnalyzing] = useState<boolean>(false);
   const [analyzeError, setAnalyzeError] = useState<string | null>(null);
   const [faceMetrics, setFaceMetrics] = useState<FaceMetrics | null>(null);
+  const [qualityGateFailed, setQualityGateFailed] = useState<boolean>(false);
+  const [qualityGateReason, setQualityGateReason] = useState<string | null>(
+    null
+  );
   const [debugLandmarks, setDebugLandmarks] = useState<DebugLandmarks | null>(
     null
   );
@@ -90,10 +94,18 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
     try {
       const measurement = await measureFaceMetricsFromBase64(imageBase64);
       setFaceMetrics(measurement.metrics);
+      setQualityGateFailed(measurement.qualityGateFailed);
+      setQualityGateReason(measurement.qualityGateReason);
       setDebugLandmarks(measurement.debugLandmarks);
       setRatioSum(measurement.ratioSum);
       setFailureReason(measurement.failureReason);
       setFallbackMessage(measurement.fallbackMessage);
+
+      if (measurement.qualityGateFailed) {
+        setAnalysisResult(null);
+        setStep(2);
+        return;
+      }
 
       const startedAt = performance.now();
       const res = await fetch("/api/analyze", {
@@ -195,6 +207,8 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
     setResultImage(null);
     setAnalysisResult(null);
     setFaceMetrics(null);
+    setQualityGateFailed(false);
+    setQualityGateReason(null);
     setFallbackMessage(null);
     setGenerateError(null);
     setAnalyzeError(null);
@@ -255,20 +269,18 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
             />
           )}
 
-          {step === 2 && analysisResult && imageBase64 && (
+          {step === 2 && (analysisResult || qualityGateFailed) && imageBase64 && (
             <StepAnalysis
               imageBase64={imageBase64}
               analysis={analysisResult}
               metrics={faceMetrics}
+              qualityGateFailed={qualityGateFailed}
+              qualityGateReason={qualityGateReason}
               debugLandmarks={debugLandmarks}
               ratioSum={ratioSum}
               failureReason={failureReason}
               analyzeDurationMs={analyzeDurationMs}
               fallbackMessage={fallbackMessage}
-              selectedFaceShape={selectedFaceShape}
-              onFaceShapeChange={setSelectedFaceShape}
-              selectedMidFaceBand={selectedMidFaceBand}
-              onMidFaceBandChange={setSelectedMidFaceBand}
               hairstyles={hairstyles}
               onSelectRecommendedStyle={(styleId) => {
                 setSelectedStyleId(styleId);

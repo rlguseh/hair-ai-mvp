@@ -79,6 +79,9 @@ export interface FaceMetrics {
   upperRatio: number;
   midRatio: number;
   lowerRatio: number;
+  deltaUpper: number;
+  deltaMid: number;
+  deltaLower: number;
   midFaceBand: MidFaceBand;
   foreheadWidthRatio: number;
   cheekWidthRatio: number;
@@ -87,17 +90,30 @@ export interface FaceMetrics {
   jawAngleEstimate: JawAngleEstimate;
   symmetryScore: number;
   detectedFaceShape: FaceShape;
+  rollDeg: number;
+  yawDeg: number;
+  pitchDeg: number;
+  faceHeightRatio: number;
+  distanceWarning: boolean;
+  headlineVerdict: string;
+}
+
+export interface ImprovementItem {
+  area: string;
+  action: string;
+  reason: string;
 }
 
 export interface AnalyzeResponse {
   mock: boolean;
-  summaryTitle: string;
+  headlineVerdict: string;
   faceShapeLabel: FaceShape;
-  ratioAnalysis: string;
-  currentHairIssue: string;
+  faceStrengths: string[];
+  currentStyleStrengths: string[];
+  improvementPlan: ImprovementItem[];
+  avoidDirection: string;
   recommendedStyleIds: string[];
   recommendedReasons: Record<string, string>;
   avoidStyleId: string;
   avoidReason: string;
-  generalTips: string;
 }
