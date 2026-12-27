@@ -6,7 +6,6 @@ import {
   Clock,
   AlertTriangle,
   Sparkles,
-  Scissors,
   X,
   CheckCircle2,
   AlertCircle,
@@ -23,35 +22,6 @@ import {
 } from "@/components/hairOptions";
 
 const MAX_CUSTOM_LENGTH = 150;
-
-interface StyleThumbnailProps {
-  styleId: string;
-  styleName: string;
-}
-
-function StyleThumbnail({ styleId, styleName }: StyleThumbnailProps) {
-  const [hasError, setHasError] = useState(false);
-
-  if (hasError) {
-    return (
-      <div className="w-16 h-16 rounded-xl bg-neutral-100 border border-neutral-200 flex flex-col items-center justify-center shrink-0 text-neutral-400">
-        <Scissors className="w-5 h-5" />
-      </div>
-    );
-  }
-
-  return (
-    <div className="w-16 h-16 rounded-xl overflow-hidden bg-neutral-100 border border-neutral-200 shrink-0">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={`/styles/${styleId}.jpg`}
-        alt={styleName}
-        onError={() => setHasError(true)}
-        className="w-full h-full object-cover"
-      />
-    </div>
-  );
-}
 
 interface StepStyleSelectProps {
   hairstyles: Hairstyle[];
@@ -103,24 +73,22 @@ export default function StepStyleSelect({
   return (
     <div className="px-4 py-4 space-y-4 pb-28">
       {/* Top Bar: Back + Uploaded Thumbnail + Selected Hair Badges */}
-      <div className="flex items-center justify-between gap-2 bg-neutral-50 border border-neutral-200 rounded-xl p-2.5">
+      <div className="flex items-center justify-between gap-2 bg-white border border-[#E2E8F0] rounded-xl p-2.5">
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-1 text-xs font-semibold text-neutral-700 hover:text-neutral-900 px-2 py-1 rounded-lg hover:bg-neutral-200/60 transition"
+          className="inline-flex items-center gap-1 text-xs font-semibold text-[#334155] hover:text-[#0F172A] px-2 py-1 rounded-lg hover:bg-[#F8F6F1] transition"
         >
           <ArrowLeft className="w-4 h-4" />
           이전
         </button>
 
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="flex items-center gap-1 flex-wrap justify-end">
-            <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white border border-neutral-200 text-neutral-700">
-              {hairTexture} · {getVolumeShortLabel(hairDensity)} ·{" "}
-              {getThicknessShortLabel(hairThickness)}
-            </span>
-          </div>
-          <div className="w-9 h-9 rounded-lg overflow-hidden border border-neutral-200 shrink-0">
+          <span className="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-[#F8F6F1] border border-[#E2E8F0] text-[#334155]">
+            {hairTexture} · {getVolumeShortLabel(hairDensity)} ·{" "}
+            {getThicknessShortLabel(hairThickness)}
+          </span>
+          <div className="w-9 h-9 rounded-lg overflow-hidden border border-[#E2E8F0] shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imageBase64}
@@ -132,14 +100,14 @@ export default function StepStyleSelect({
       </div>
 
       {/* 2 Tabs */}
-      <div className="grid grid-cols-2 gap-1.5 bg-neutral-100 p-1 rounded-xl">
+      <div className="grid grid-cols-2 gap-1.5 bg-white border border-[#E2E8F0] p-1 rounded-xl">
         <button
           type="button"
           onClick={() => setActiveTab("preset")}
           className={`py-2 rounded-lg text-xs font-bold transition ${
             activeTab === "preset"
-              ? "bg-white text-neutral-900 shadow-sm"
-              : "text-neutral-500 hover:text-neutral-800"
+              ? "bg-[#0F172A] text-[#F8F6F1]"
+              : "text-[#64748B] hover:text-[#0F172A]"
           }`}
         >
           추천 스타일 {orderedHairstyles.length}종
@@ -149,8 +117,8 @@ export default function StepStyleSelect({
           onClick={() => setActiveTab("custom")}
           className={`py-2 rounded-lg text-xs font-bold transition ${
             activeTab === "custom"
-              ? "bg-white text-neutral-900 shadow-sm"
-              : "text-neutral-500 hover:text-neutral-800"
+              ? "bg-[#0F172A] text-[#F8F6F1]"
+              : "text-[#64748B] hover:text-[#0F172A]"
           }`}
         >
           직접 입력
@@ -162,6 +130,7 @@ export default function StepStyleSelect({
         <div className="space-y-2.5">
           {orderedHairstyles.map((style) => {
             const isSelected = selectedStyleId === style.id;
+            const isRecommended = recommendedStyleIds.includes(style.id);
             const thicknessFit = style.hairThicknessFit[hairThickness];
 
             return (
@@ -182,73 +151,72 @@ export default function StepStyleSelect({
                     setPreviewStyle(style);
                   }
                 }}
-                className={`rounded-xl border p-3 cursor-pointer transition flex items-start gap-3 ${
+                className={`rounded-2xl border p-4 cursor-pointer transition space-y-2 ${
                   isSelected
-                    ? "border-neutral-900 bg-neutral-50 ring-1 ring-neutral-900"
-                    : "border-neutral-200 bg-white hover:border-neutral-300"
+                    ? "border-[#0F172A] bg-white ring-1 ring-[#0F172A]"
+                    : "border-[#E2E8F0] bg-white hover:border-[#64748B]"
                 }`}
               >
-                <StyleThumbnail styleId={style.id} styleName={style.name} />
-
-                <div className="flex-1 min-w-0 space-y-1">
-                  <div className="flex items-center justify-between gap-2">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="space-y-1">
                     <div className="flex items-center gap-1.5 flex-wrap">
-                      {recommendedStyleIds.includes(style.id) && (
-                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
+                      {isRecommended && (
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#0F172A] text-[#B89B5E]">
                           내 얼굴형 맞춤 추천
                         </span>
                       )}
                       {style.isTrending && (
-                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200">
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#F8F6F1] text-[#334155] border border-[#E2E8F0]">
                           요즘 눈에 띄는
                         </span>
                       )}
-                      <h3 className="text-sm font-bold text-neutral-900">
-                        {style.name}
-                      </h3>
                     </div>
-                    {isSelected && (
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neutral-900 text-white shrink-0">
-                        선택됨
-                      </span>
-                    )}
+                    <h3 className="text-base font-bold text-[#0F172A] tracking-tight">
+                      {style.name}
+                    </h3>
                   </div>
 
-                  <p className="text-xs text-neutral-600 line-clamp-2 leading-snug">
-                    {style.oneLineSummary}
-                  </p>
-
-                  <p className="text-[11px] text-rose-800 font-medium line-clamp-1">
-                    여자 시선 포인트: {style.femaleAppealPoint}
-                  </p>
-
-                  <div className="flex items-center gap-2 flex-wrap pt-0.5">
-                    <span className="inline-flex items-center gap-1 text-[11px] text-neutral-500">
-                      <Clock className="w-3 h-3" />
-                      {style.stylingMinutes}
+                  {isSelected && (
+                    <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#0F172A] text-[#F8F6F1] shrink-0">
+                      선택됨
                     </span>
-                    {thicknessFit === "하" && (
-                      <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">
-                        <AlertTriangle className="w-3 h-3" />
-                        손질 난이도 높음
-                      </span>
-                    )}
-                  </div>
+                  )}
+                </div>
+
+                <p className="text-xs text-[#B89B5E] font-semibold leading-snug">
+                  여자 시선 포인트 · {style.femaleAppealPoint}
+                </p>
+
+                <p className="text-xs text-[#64748B] leading-snug">
+                  {style.oneLineSummary}
+                </p>
+
+                <div className="flex items-center gap-2 flex-wrap pt-0.5">
+                  <span className="inline-flex items-center gap-1 text-[11px] text-[#334155] font-medium">
+                    <Clock className="w-3 h-3 text-[#64748B]" />
+                    손질 {style.stylingMinutes}
+                  </span>
+                  {thicknessFit === "하" && (
+                    <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#F8F6F1] text-[#334155] border border-[#B89B5E]">
+                      <AlertTriangle className="w-3 h-3 text-[#B89B5E]" />
+                      손질 난이도 높음
+                    </span>
+                  )}
                 </div>
               </div>
             );
           })}
         </div>
       ) : (
-        <div className="space-y-3 pt-1">
+        <div className="rounded-2xl bg-white border border-[#E2E8F0] p-4 space-y-3">
           <div className="flex items-center justify-between">
             <label
               htmlFor="custom-style-input"
-              className="text-xs font-bold text-neutral-800"
+              className="text-xs font-bold text-[#0F172A]"
             >
               원하는 스타일을 자유롭게 설명해 주세요
             </label>
-            <span className="text-[11px] text-neutral-400">
+            <span className="text-[11px] text-[#64748B]">
               {customStyleText.length}/{MAX_CUSTOM_LENGTH}자
             </span>
           </div>
@@ -264,32 +232,32 @@ export default function StepStyleSelect({
               }
             }}
             placeholder="예: 옆머리는 깔끔하게 다운펌하고 앞머리는 눈썹 위에서 자연스럽게 넘긴 짧은 댄디컷"
-            className="w-full rounded-xl border border-neutral-200 px-3.5 py-3 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8F6F1] px-3.5 py-3 text-[15px] text-[#0F172A] placeholder:text-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#0F172A]"
           />
-          <p className="text-[11px] text-neutral-500 leading-relaxed">
-            직접 입력한 스타일은 다음 단계에서 입력한 설명을 바탕으로
-            적용됩니다.
+          <p className="text-xs text-[#64748B] leading-relaxed">
+            직접 입력한 스타일은 모발 3조건을 반영한 맞춤 미용실 오더지로
+            생성됩니다.
           </p>
         </div>
       )}
 
       {errorMessage && (
-        <div className="flex items-start gap-2 rounded-xl bg-rose-50 border border-rose-200 px-3.5 py-3 text-xs text-rose-700">
-          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+        <div className="flex items-start gap-2 rounded-xl bg-white border border-[#B89B5E] px-3.5 py-3 text-xs text-[#0F172A]">
+          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
           <span>{errorMessage}</span>
         </div>
       )}
 
       {/* Sticky Bottom CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-20 pointer-events-none">
-        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-gradient-to-t from-white via-white to-transparent pointer-events-auto">
+        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-[#F8F6F1]/95 backdrop-blur border-t border-[#E2E8F0] pointer-events-auto">
           <button
             type="button"
             disabled={!canApply}
             onClick={onApply}
-            className="w-full py-3.5 px-4 rounded-xl bg-neutral-900 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:bg-neutral-800 active:scale-[0.99] transition disabled:opacity-40 disabled:cursor-not-allowed"
+            className="w-full py-3.5 px-4 rounded-xl bg-[#0F172A] text-[#F8F6F1] font-bold text-[15px] flex items-center justify-center gap-2 hover:bg-[#1E293B] active:scale-[0.99] transition disabled:opacity-40 disabled:cursor-not-allowed"
           >
-            <Sparkles className="w-4 h-4" />
+            <Sparkles className="w-4 h-4 text-[#B89B5E]" />
             <span>내 얼굴에 적용하기</span>
           </button>
         </div>
@@ -298,26 +266,26 @@ export default function StepStyleSelect({
       {/* Bottom Preview Sheet */}
       {previewStyle && (
         <div
-          className="fixed inset-0 z-30 bg-black/50 flex items-end justify-center"
+          className="fixed inset-0 z-30 bg-[#0F172A]/60 flex items-end justify-center"
           onClick={() => setPreviewStyle(null)}
         >
           <div
-            className="w-full max-w-md bg-white rounded-t-2xl max-h-[80vh] overflow-y-auto p-5 space-y-4 shadow-xl"
+            className="w-full max-w-md bg-white rounded-t-2xl max-h-[80vh] overflow-y-auto p-5 space-y-4 border-t border-[#E2E8F0]"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3">
               <div className="space-y-1">
                 <div className="flex items-center gap-1.5 flex-wrap">
                   {previewStyle.isTrending && (
-                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200">
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#F8F6F1] text-[#334155] border border-[#E2E8F0]">
                       요즘 눈에 띄는
                     </span>
                   )}
-                  <h3 className="text-base font-bold text-neutral-900">
+                  <h3 className="text-lg font-bold text-[#0F172A] tracking-tight">
                     {previewStyle.name}
                   </h3>
                 </div>
-                <p className="text-xs text-neutral-500">
+                <p className="text-xs text-[#64748B]">
                   {previewStyle.oneLineSummary}
                 </p>
               </div>
@@ -325,32 +293,37 @@ export default function StepStyleSelect({
                 type="button"
                 onClick={() => setPreviewStyle(null)}
                 aria-label="닫기"
-                className="p-1.5 rounded-lg text-neutral-400 hover:bg-neutral-100"
+                className="p-1.5 rounded-lg text-[#64748B] hover:bg-[#F8F6F1]"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] font-medium">
+              <strong className="text-[#B89B5E]">여자 시선 포인트:</strong>{" "}
+              {previewStyle.femaleAppealPoint}
+            </div>
+
             <div className="flex flex-wrap gap-1.5 text-[11px]">
-              <span className="px-2 py-1 rounded-md bg-neutral-100 text-neutral-700 font-medium">
+              <span className="px-2.5 py-1 rounded-md bg-[#F8F6F1] text-[#334155] font-medium border border-[#E2E8F0]">
                 손질 {previewStyle.stylingMinutes}
               </span>
-              <span className="px-2 py-1 rounded-md bg-emerald-50 text-emerald-800 font-medium">
+              <span className="px-2.5 py-1 rounded-md bg-[#0F172A] text-[#F8F6F1] font-medium">
                 추천: {previewStyle.bestFaceShapes.join(", ")}
               </span>
               {previewStyle.avoidFaceShapes.length > 0 && (
-                <span className="px-2 py-1 rounded-md bg-rose-50 text-rose-700 font-medium">
+                <span className="px-2.5 py-1 rounded-md bg-white text-[#64748B] font-medium border border-[#E2E8F0]">
                   주의: {previewStyle.avoidFaceShapes.join(", ")}
                 </span>
               )}
             </div>
 
             <div className="space-y-1.5">
-              <h4 className="text-xs font-bold text-emerald-700 flex items-center gap-1">
-                <CheckCircle2 className="w-3.5 h-3.5" />
+              <h4 className="text-xs font-bold text-[#0F172A] flex items-center gap-1">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#B89B5E]" />
                 주요 장점
               </h4>
-              <ul className="space-y-1 text-xs text-neutral-700 list-disc pl-4">
+              <ul className="space-y-1 text-xs text-[#334155] list-disc pl-4">
                 {previewStyle.pros.map((p, idx) => (
                   <li key={idx}>{p}</li>
                 ))}
@@ -358,11 +331,11 @@ export default function StepStyleSelect({
             </div>
 
             <div className="space-y-1.5">
-              <h4 className="text-xs font-bold text-rose-700 flex items-center gap-1">
-                <AlertCircle className="w-3.5 h-3.5" />
+              <h4 className="text-xs font-bold text-[#334155] flex items-center gap-1">
+                <AlertCircle className="w-3.5 h-3.5 text-[#64748B]" />
                 참고할 단점
               </h4>
-              <ul className="space-y-1 text-xs text-neutral-700 list-disc pl-4">
+              <ul className="space-y-1 text-xs text-[#64748B] list-disc pl-4">
                 {previewStyle.cons.map((c, idx) => (
                   <li key={idx}>{c}</li>
                 ))}
@@ -372,7 +345,7 @@ export default function StepStyleSelect({
             <button
               type="button"
               onClick={() => setPreviewStyle(null)}
-              className="w-full py-3 rounded-xl bg-neutral-900 text-white text-sm font-bold hover:bg-neutral-800 transition"
+              className="w-full py-3 rounded-xl bg-[#0F172A] text-[#F8F6F1] text-[15px] font-bold hover:bg-[#1E293B] transition"
             >
               확인 (스타일 선택됨)
             </button>

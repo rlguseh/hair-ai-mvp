@@ -24,9 +24,9 @@ export const THICKNESS_OPTIONS: Array<{
 ];
 
 export function fitBadgeClass(fit: FitLevel): string {
-  if (fit === "상") return "bg-emerald-100 text-emerald-800 border-emerald-200";
-  if (fit === "중") return "bg-amber-100 text-amber-800 border-amber-200";
-  return "bg-rose-100 text-rose-800 border-rose-200";
+  if (fit === "상") return "bg-[#0F172A] text-[#F8F6F1] border-[#0F172A]";
+  if (fit === "중") return "bg-[#F8F6F1] text-[#334155] border-[#E2E8F0]";
+  return "bg-white text-[#64748B] border-[#E2E8F0]";
 }
 
 export function getThicknessShortLabel(thickness: HairThickness): string {

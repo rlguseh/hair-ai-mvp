@@ -202,33 +202,35 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
   }
 
   return (
-    <main className="min-h-screen bg-neutral-50 text-neutral-900">
-      <div className="max-w-md mx-auto min-h-screen bg-white shadow-sm flex flex-col">
+    <main className="min-h-screen bg-[#F8F6F1] text-[#0F172A]">
+      <div className="max-w-md mx-auto min-h-screen bg-[#F8F6F1] flex flex-col">
         {/* Header + Progress Bar */}
-        <header className="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-neutral-100">
+        <header className="sticky top-0 z-20 bg-[#F8F6F1]/95 backdrop-blur border-b border-[#E2E8F0]">
           <div className="px-4 py-3 flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <div className="w-7 h-7 rounded-lg bg-neutral-900 text-white flex items-center justify-center">
+              <div className="w-7 h-7 rounded-lg bg-[#0F172A] text-[#B89B5E] flex items-center justify-center">
                 <Scissors className="w-3.5 h-3.5" />
               </div>
-              <h1 className="text-sm font-bold tracking-tight">헤어핏 AI</h1>
+              <h1 className="text-sm font-bold tracking-tight text-[#0F172A]">
+                헤어핏 AI
+              </h1>
             </div>
 
             <div className="flex items-center gap-2">
               {initialMockMode && (
-                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-white border border-[#E2E8F0] text-[#64748B]">
                   테스트 모드
                 </span>
               )}
-              <span className="text-xs font-bold text-neutral-500">
+              <span className="text-xs font-bold text-[#334155]">
                 {progressNumber}/4
               </span>
             </div>
           </div>
 
-          <div className="h-1 w-full bg-neutral-100 overflow-hidden">
+          <div className="h-1 w-full bg-[#E2E8F0] overflow-hidden">
             <div
-              className="h-full bg-neutral-900 transition-all duration-300"
+              className="h-full bg-[#0F172A] transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -303,8 +305,9 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
             />
           )}
 
-          {step === 4 && (
+          {step === 4 && imageBase64 && (
             <StepGenerating
+              imageBase64={imageBase64}
               styleName={resultStyleName}
               isMockMode={initialMockMode}
             />
@@ -318,6 +321,8 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
               styleName={resultStyleName}
               selectedStyle={customStyleText.trim() ? null : selectedStyle}
               customOrder={customStyleText.trim() ? resultCustomOrder : null}
+              faceShape={selectedFaceShape}
+              midFaceBand={selectedMidFaceBand}
               hairTexture={hairTexture}
               hairDensity={hairDensity}
               hairThickness={hairThickness}

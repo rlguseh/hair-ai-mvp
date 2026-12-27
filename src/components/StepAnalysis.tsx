@@ -8,7 +8,6 @@ import {
   Sparkles,
   CheckCircle2,
   Info,
-  Scissors,
   Heart,
 } from "lucide-react";
 import type {
@@ -89,7 +88,7 @@ export default function StepAnalysis({
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-1 text-xs font-semibold text-neutral-700 hover:text-neutral-900 px-2 py-1 rounded-lg hover:bg-neutral-100 transition"
+          className="inline-flex items-center gap-1 text-xs font-semibold text-[#334155] hover:text-[#0F172A] px-2 py-1 rounded-lg hover:bg-white transition"
         >
           <ArrowLeft className="w-4 h-4" />
           이전
@@ -102,15 +101,15 @@ export default function StepAnalysis({
               onClick={() => setShowDebug((prev) => !prev)}
               className={`text-[10px] font-bold px-2 py-0.5 rounded-full border transition ${
                 showDebug
-                  ? "bg-neutral-900 text-emerald-400 border-neutral-900"
-                  : "bg-neutral-100 text-neutral-700 border-neutral-300 hover:bg-neutral-200"
+                  ? "bg-[#0F172A] text-[#B89B5E] border-[#0F172A]"
+                  : "bg-white text-[#334155] border-[#E2E8F0] hover:border-[#64748B]"
               }`}
             >
               디버그 보기 {showDebug ? "ON" : "OFF"}
             </button>
           )}
           {analysis.mock && (
-            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200">
+            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-white text-[#64748B] border border-[#E2E8F0]">
               모의 진단 결과 (API 비용 0원 모드)
             </span>
           )}
@@ -131,20 +130,20 @@ export default function StepAnalysis({
 
       {/* Fallback message if MediaPipe could not detect */}
       {fallbackMessage && (
-        <div className="flex items-start gap-2 rounded-xl bg-amber-50 border border-amber-200 px-3 py-2.5 text-xs text-amber-900">
-          <Info className="w-4 h-4 shrink-0 mt-0.5 text-amber-700" />
+        <div className="flex items-start gap-2 rounded-xl bg-white border border-[#B89B5E] px-3 py-2.5 text-xs text-[#0F172A]">
+          <Info className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
           <span>{fallbackMessage}</span>
         </div>
       )}
 
-      {/* Face Shape Badge + Direct Correction (Face Shape & Mid-face Band) */}
-      <section className="rounded-2xl border border-neutral-200 bg-neutral-50 p-4 space-y-3">
+      {/* Face Shape Badge + Direct Correction */}
+      <section className="rounded-2xl border border-[#E2E8F0] bg-white p-4 space-y-3">
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex items-center gap-2">
-            <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-neutral-900 text-white">
+            <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#0F172A] text-[#F8F6F1]">
               {selectedFaceShape}
             </span>
-            <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-white border border-neutral-200 text-neutral-700">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#F8F6F1] border border-[#E2E8F0] text-[#334155]">
               중안부 {selectedMidFaceBand}
             </span>
           </div>
@@ -153,7 +152,7 @@ export default function StepAnalysis({
             aria-label="얼굴형 직접 보정"
             value={selectedFaceShape}
             onChange={(e) => onFaceShapeChange(e.target.value as FaceShape)}
-            className="text-xs font-semibold rounded-lg border border-neutral-300 bg-white px-2.5 py-1.5 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-neutral-900"
+            className="text-xs font-semibold rounded-lg border border-[#E2E8F0] bg-[#F8F6F1] px-2.5 py-1.5 text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#0F172A]"
           >
             {FACE_SHAPES.map((shape) => (
               <option key={shape} value={shape}>
@@ -163,13 +162,13 @@ export default function StepAnalysis({
           </select>
         </div>
 
-        <h2 className="text-base font-bold text-neutral-900 leading-snug">
+        <h2 className="text-lg font-bold text-[#0F172A] tracking-tight leading-snug">
           {analysis.summaryTitle}
         </h2>
 
         {/* Direct Mid-face Length Correction Chips */}
         <div className="flex items-center justify-between gap-2 pt-1 flex-wrap">
-          <span className="text-[11px] text-neutral-500">
+          <span className="text-xs text-[#64748B] font-medium">
             중안부 길이 직접 보정:
           </span>
           <div className="flex items-center gap-1.5">
@@ -180,10 +179,10 @@ export default function StepAnalysis({
                   key={opt.value}
                   type="button"
                   onClick={() => onMidFaceBandChange(opt.value)}
-                  className={`px-2.5 py-1 rounded-full text-[11px] font-semibold border transition ${
+                  className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
                     active
-                      ? "bg-neutral-900 text-white border-neutral-900"
-                      : "bg-white text-neutral-700 border-neutral-200 hover:bg-neutral-100"
+                      ? "bg-[#0F172A] text-[#F8F6F1] border-[#0F172A]"
+                      : "bg-[#F8F6F1] text-[#334155] border-[#E2E8F0] hover:border-[#64748B]"
                   }`}
                 >
                   {opt.label}
@@ -193,75 +192,73 @@ export default function StepAnalysis({
           </div>
         </div>
 
-        <p className="text-[11px] text-neutral-500">
+        <p className="text-[11px] text-[#64748B]">
           참고 범위 (촬영 각도에 따라 오차 가능) · 직접 보정할 수 있어요
         </p>
       </section>
 
-      {/* Ratio Visualization Card (only when metrics is available) */}
+      {/* Ratio Visualization Card */}
       {metrics && (
-        <section className="rounded-2xl border border-neutral-200 bg-white p-4 space-y-4">
+        <section className="rounded-2xl border border-[#E2E8F0] bg-white p-4 space-y-4">
           <div className="flex items-center justify-between gap-2 flex-wrap">
-            <h3 className="text-xs font-bold text-neutral-900">
+            <h3 className="text-xs font-bold text-[#0F172A]">
               얼굴 비율 정량 측정
             </h3>
-            <span className="text-[11px] text-neutral-500 font-medium">
+            <span className="text-[11px] text-[#64748B] font-medium">
               참고 범위 (촬영 각도에 따라 오차 가능)
             </span>
           </div>
 
-          {/* 상·중·하안부 비율 막대 */}
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between text-[11px] font-semibold text-neutral-600">
+            <div className="flex items-center justify-between text-[11px] font-semibold text-[#334155]">
               <span>상안부 {metrics.upperRatio}%</span>
               <span>
                 중안부 {metrics.midRatio}% ({selectedMidFaceBand})
               </span>
               <span>하안부 {metrics.lowerRatio}%</span>
             </div>
-            <div className="h-3 w-full rounded-full overflow-hidden flex bg-neutral-100">
+            <div className="h-2.5 w-full rounded-full overflow-hidden flex bg-[#F8F6F1] border border-[#E2E8F0]">
               <div
-                className="bg-neutral-800 h-full"
+                className="bg-[#0F172A] h-full"
                 style={{ width: `${metrics.upperRatio}%` }}
               />
               <div
-                className="bg-neutral-500 h-full"
+                className="bg-[#B89B5E] h-full"
                 style={{ width: `${metrics.midRatio}%` }}
               />
               <div
-                className="bg-neutral-300 h-full"
+                className="bg-[#64748B] h-full"
                 style={{ width: `${metrics.lowerRatio}%` }}
               />
             </div>
-            <p className="text-[10px] text-neutral-400">
+            <p className="text-[11px] text-[#64748B]">
               한국인 남성 평균 참고(상 30.6% · 중 33.7% · 하 35.7%) · 좌우 대칭{" "}
               {metrics.symmetryScore}점 · 턱선 {metrics.jawAngleEstimate}
             </p>
           </div>
 
-          {/* 광대=100 대비 이마/턱 너비 */}
           <div className="grid grid-cols-3 gap-2 pt-1">
-            <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-2.5 text-center">
-              <span className="text-[10px] text-neutral-500 block">
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 text-center">
+              <span className="text-[10px] text-[#64748B] block">
                 이마 너비
               </span>
-              <span className="text-sm font-bold text-neutral-900">
+              <span className="text-sm font-bold text-[#0F172A]">
                 {metrics.foreheadWidthRatio}
               </span>
             </div>
-            <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-2.5 text-center">
-              <span className="text-[10px] text-neutral-500 block">
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 text-center">
+              <span className="text-[10px] text-[#64748B] block">
                 광대 (기준)
               </span>
-              <span className="text-sm font-bold text-neutral-900">
+              <span className="text-sm font-bold text-[#0F172A]">
                 {metrics.cheekWidthRatio}
               </span>
             </div>
-            <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-2.5 text-center">
-              <span className="text-[10px] text-neutral-500 block">
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 text-center">
+              <span className="text-[10px] text-[#64748B] block">
                 턱 너비
               </span>
-              <span className="text-sm font-bold text-neutral-900">
+              <span className="text-sm font-bold text-[#0F172A]">
                 {metrics.jawWidthRatio}
               </span>
             </div>
@@ -270,75 +267,70 @@ export default function StepAnalysis({
       )}
 
       {/* 여성 관점 호감 포인트 해석 박스 */}
-      <section className="rounded-2xl border border-neutral-200 bg-white p-4 space-y-3">
-        <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-1.5">
-          <Sparkles className="w-4 h-4 text-neutral-700" />
+      <section className="rounded-2xl border border-[#E2E8F0] bg-white p-4 space-y-3">
+        <h3 className="text-[15px] font-bold text-[#0F172A] tracking-tight flex items-center gap-1.5">
+          <Sparkles className="w-4 h-4 text-[#B89B5E]" />
           이 얼굴형에서 호감도 올리는 핵심 포인트
         </h3>
 
-        <div className="space-y-2.5 text-xs text-neutral-700 leading-relaxed">
+        <div className="space-y-3 text-[15px] text-[#334155] leading-relaxed">
           <div>
-            <span className="font-bold text-neutral-900 block mb-0.5">
+            <span className="text-xs font-bold text-[#0F172A] block mb-0.5">
               비율 · 인상 포인트
             </span>
-            <p>{analysis.ratioAnalysis}</p>
+            <p className="text-sm">{analysis.ratioAnalysis}</p>
           </div>
           <div>
-            <span className="font-bold text-neutral-900 block mb-0.5">
+            <span className="text-xs font-bold text-[#0F172A] block mb-0.5">
               현재 머리 보완 포인트
             </span>
-            <p>{analysis.currentHairIssue}</p>
+            <p className="text-sm">{analysis.currentHairIssue}</p>
           </div>
-          <div className="rounded-xl bg-neutral-50 border border-neutral-200 p-3">
-            <span className="font-bold text-neutral-900 block mb-0.5">
+          <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-3">
+            <span className="text-xs font-bold text-[#0F172A] block mb-0.5">
               앞머리 기장·볼륨으로 보완하는 법
             </span>
-            <p>{analysis.generalTips}</p>
+            <p className="text-sm">{analysis.generalTips}</p>
           </div>
         </div>
       </section>
 
-      {/* 추천 스타일 3~4개 카드 (여자 시선 포인트 포함) */}
+      {/* 추천 스타일 3~4개 카드 */}
       <section className="space-y-2.5">
         <div className="flex items-center justify-between">
-          <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-1.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+          <h3 className="text-[15px] font-bold text-[#0F172A] tracking-tight flex items-center gap-1.5">
+            <CheckCircle2 className="w-4 h-4 text-[#B89B5E]" />
             호감도 높은 추천 스타일 {recommendedStyles.length}종
           </h3>
-          <span className="text-[11px] text-neutral-500">
-            누르면 바로 선택됩니다
-          </span>
+          <span className="text-xs text-[#64748B]">누르면 바로 선택</span>
         </div>
 
-        <div className="space-y-2">
+        <div className="space-y-2.5">
           {recommendedStyles.map((style) => (
             <button
               key={style.id}
               type="button"
               onClick={() => onSelectRecommendedStyle(style.id)}
-              className="w-full text-left rounded-xl border border-neutral-200 bg-white hover:border-neutral-900 hover:bg-neutral-50 p-3.5 transition space-y-2"
+              className="w-full text-left rounded-2xl border border-[#E2E8F0] bg-white hover:border-[#0F172A] p-4 transition space-y-2"
             >
               <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-1.5">
-                  <Scissors className="w-3.5 h-3.5 text-neutral-700" />
-                  <span className="text-sm font-bold text-neutral-900">
-                    {style.name}
-                  </span>
-                </div>
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span className="text-base font-bold text-[#0F172A] tracking-tight">
+                  {style.name}
+                </span>
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#0F172A] text-[#B89B5E]">
                   맞춤 추천
                 </span>
               </div>
 
-              <div className="flex items-start gap-1.5 rounded-lg bg-rose-50/70 border border-rose-100 px-2.5 py-1.5 text-[11px] text-rose-900 font-medium">
-                <Heart className="w-3.5 h-3.5 shrink-0 mt-0.5 text-rose-500" />
+              <div className="flex items-start gap-1.5 rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] font-semibold">
+                <Heart className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#B89B5E]" />
                 <span>
-                  <strong className="font-bold">여자 시선 포인트:</strong>{" "}
+                  <strong className="text-[#B89B5E]">여자 시선 포인트:</strong>{" "}
                   {style.femaleAppealPoint}
                 </span>
               </div>
 
-              <p className="text-xs text-neutral-600 leading-relaxed">
+              <p className="text-xs text-[#64748B] leading-relaxed">
                 {analysis.recommendedReasons[style.id] ?? style.oneLineSummary}
               </p>
             </button>
@@ -348,34 +340,34 @@ export default function StepAnalysis({
 
       {/* 피하면 좋은 인상을 주는 스타일 1개 카드 */}
       {avoidStyle && (
-        <section className="rounded-2xl border border-rose-200 bg-rose-50 p-4 space-y-1.5">
-          <div className="flex items-center gap-1.5 text-rose-800">
-            <AlertTriangle className="w-4 h-4 shrink-0" />
+        <section className="rounded-2xl border border-[#B89B5E] bg-white p-4 space-y-1.5">
+          <div className="flex items-center gap-1.5 text-[#0F172A]">
+            <AlertTriangle className="w-4 h-4 shrink-0 text-[#B89B5E]" />
             <h3 className="text-xs font-bold">
               피하면 좋은 인상을 주는 스타일: {avoidStyle.name}
             </h3>
           </div>
-          <p className="text-xs text-rose-900 leading-relaxed">
+          <p className="text-xs text-[#334155] leading-relaxed">
             {analysis.avoidReason}
           </p>
         </section>
       )}
 
       {/* Trust Note */}
-      <p className="text-[11px] text-neutral-400 text-center pt-1">
+      <p className="text-[11px] text-[#64748B] text-center pt-1">
         미용 전문가 일반 원칙 기반 (실제 여성 설문 데이터 연동 예정)
       </p>
 
       {/* Sticky Bottom CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-20 pointer-events-none">
-        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-gradient-to-t from-white via-white to-transparent pointer-events-auto">
+        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-[#F8F6F1]/95 backdrop-blur border-t border-[#E2E8F0] pointer-events-auto">
           <button
             type="button"
             onClick={onGoToAllStyles}
-            className="w-full py-3.5 px-4 rounded-xl bg-neutral-900 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:bg-neutral-800 active:scale-[0.99] transition"
+            className="w-full py-3.5 px-4 rounded-xl bg-[#0F172A] text-[#F8F6F1] font-bold text-[15px] flex items-center justify-center gap-2 hover:bg-[#1E293B] active:scale-[0.99] transition"
           >
             <span>전체 19종 / 직접 입력 보러 가기</span>
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-4 h-4 text-[#B89B5E]" />
           </button>
         </div>
       </div>

@@ -8,6 +8,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Loader2,
+  ShieldCheck,
 } from "lucide-react";
 import { compressImageToBase64 } from "@/lib/imageCompress";
 import CameraModal from "@/components/CameraModal";
@@ -79,48 +80,46 @@ export default function StepProfileInput({
   }
 
   return (
-    <div className="px-4 py-5 space-y-6 pb-28">
-      {/* Short Intro */}
-      <div className="space-y-1">
-        <h2 className="text-lg font-bold text-neutral-900 tracking-tight">
-          나에게 맞는 헤어스타일 찾기
+    <div className="px-4 py-5 space-y-5 pb-28">
+      {/* Hero Section (Above the fold) */}
+      <section className="space-y-2.5">
+        <span className="inline-block text-[11px] font-bold tracking-wider uppercase text-[#B89B5E]">
+          MEN&apos;S GROOMING LAB
+        </span>
+        <h2 className="text-[22px] font-bold text-[#0F172A] tracking-tight leading-snug">
+          내 얼굴형·중안부에 딱 맞는
+          <br />
+          훈남 헤어 &amp; 미용실 오더지
         </h2>
-        <p className="text-xs text-neutral-500">
-          정면 사진 1장과 내 모발 조건만 선택하면 바로 스타일을 시뮬레이션할 수
-          있어요.
+        <p className="text-[15px] text-[#334155] leading-relaxed">
+          정면 사진 1장과 모발 조건으로 어울리는 스타일과 미용실 주문 멘트를
+          바로 받아보세요.
         </p>
-      </div>
+        <div className="inline-flex items-center gap-1.5 text-xs text-[#64748B] font-medium">
+          <ShieldCheck className="w-3.5 h-3.5 text-[#B89B5E]" />
+          <span>AI 분석은 참고 범위 · 정면 촬영 기준</span>
+        </div>
+      </section>
 
       {/* Photo Upload */}
-      <section className="space-y-3">
+      <section className="rounded-2xl bg-white border border-[#E2E8F0] p-4 space-y-3">
         <div className="flex items-center justify-between">
-          <h3 className="text-sm font-bold text-neutral-900">1. 정면 사진</h3>
-          {imageBase64 && (
+          <h3 className="text-[15px] font-bold text-[#0F172A] tracking-tight">
+            1. 정면 사진
+          </h3>
+          {imageBase64 && !isAnalyzing && (
             <button
               type="button"
               onClick={() => {
                 onImageChange(null);
                 setImageError(null);
               }}
-              className="text-xs text-neutral-500 underline"
+              className="text-xs font-semibold text-[#64748B] underline"
             >
               다시 올리기
             </button>
           )}
         </div>
-
-        <p className="text-xs text-neutral-600 bg-neutral-100 rounded-xl px-3.5 py-2.5 leading-relaxed">
-          팔을 쭉 펴고 눈높이에서 정면으로 찍어주세요. 사진은 합성을 위해
-          외부 AI 서비스로 전송됩니다.
-          {isMockMode && (
-            <span className="block mt-1 font-semibold text-amber-800">
-              (현재 테스트 모드: 사진이 외부로 전송되지 않습니다)
-            </span>
-          )}
-          <span className="block mt-1 text-[11px] text-neutral-500">
-            카톡 안에서는 기본 브라우저(사파리/크롬)로 열면 가장 잘 됩니다
-          </span>
-        </p>
 
         <input
           ref={albumInputRef}
@@ -131,17 +130,28 @@ export default function StepProfileInput({
         />
 
         {imageBase64 ? (
-          <div className="relative rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-100 aspect-[3/4] max-h-72 mx-auto w-56">
+          <div className="relative rounded-xl overflow-hidden border border-[#E2E8F0] bg-[#0F172A] aspect-[3/4] max-h-72 mx-auto w-56">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imageBase64}
               alt="업로드된 정면 사진"
               className="w-full h-full object-cover"
             />
-            <div className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full bg-black/70 text-white px-2.5 py-1 text-[11px] font-medium">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              사진 준비 완료
-            </div>
+            {isAnalyzing ? (
+              <div className="absolute inset-0 bg-[#0F172A]/45">
+                <div className="animate-scanline absolute inset-x-0 h-0.5 bg-[#B89B5E] shadow-[0_0_12px_#B89B5E]" />
+                <div className="absolute inset-x-0 bottom-3 flex justify-center">
+                  <span className="text-[11px] font-bold text-[#F8F6F1] bg-[#0F172A]/85 px-3 py-1 rounded-full border border-[#B89B5E]/50">
+                    얼굴 비율 랜드마크 스캔 중…
+                  </span>
+                </div>
+              </div>
+            ) : (
+              <div className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full bg-[#0F172A]/85 text-[#F8F6F1] px-2.5 py-1 text-[11px] font-semibold">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#B89B5E]" />
+                사진 준비 완료
+              </div>
+            )}
           </div>
         ) : (
           <div className="grid grid-cols-2 gap-2.5">
@@ -152,38 +162,52 @@ export default function StepProfileInput({
                 setImageError(null);
                 setIsCameraOpen(true);
               }}
-              className="flex flex-col items-center justify-center gap-2 py-6 px-3 rounded-2xl border border-neutral-200 bg-white hover:bg-neutral-50 active:scale-[0.99] transition text-sm font-semibold disabled:opacity-50"
+              className="flex flex-col items-center justify-center gap-2 py-5 px-3 rounded-xl border border-[#E2E8F0] bg-[#F8F6F1] hover:border-[#0F172A] active:scale-[0.99] transition text-[15px] font-bold text-[#0F172A] disabled:opacity-50"
             >
-              <Camera className="w-5 h-5 text-neutral-800" />
+              <Camera className="w-5 h-5 text-[#0F172A]" />
               <span>카메라 촬영</span>
             </button>
             <button
               type="button"
               disabled={isCompressing}
               onClick={() => albumInputRef.current?.click()}
-              className="flex flex-col items-center justify-center gap-2 py-6 px-3 rounded-2xl border border-neutral-200 bg-white hover:bg-neutral-50 active:scale-[0.99] transition text-sm font-semibold disabled:opacity-50"
+              className="flex flex-col items-center justify-center gap-2 py-5 px-3 rounded-xl border border-[#E2E8F0] bg-[#F8F6F1] hover:border-[#0F172A] active:scale-[0.99] transition text-[15px] font-bold text-[#0F172A] disabled:opacity-50"
             >
-              <ImageIcon className="w-5 h-5 text-neutral-800" />
+              <ImageIcon className="w-5 h-5 text-[#0F172A]" />
               <span>앨범 선택</span>
             </button>
           </div>
         )}
 
+        <div className="text-xs text-[#64748B] leading-relaxed space-y-0.5">
+          <p>
+            팔을 쭉 펴고 눈높이에서 정면으로 찍어주세요.
+            {isMockMode
+              ? " (테스트 모드: 사진이 외부로 전송되지 않습니다)"
+              : " 사진은 합성을 위해 외부 AI 서비스로 전송됩니다."}
+          </p>
+          <p className="text-[11px] text-[#64748B]">
+            카톡 안에서는 기본 브라우저(사파리/크롬)로 열면 가장 잘 됩니다
+          </p>
+        </div>
+
         {imageError && (
-          <div className="flex items-start gap-2 rounded-xl bg-rose-50 border border-rose-200 px-3 py-2.5 text-xs text-rose-700">
-            <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+          <div className="flex items-start gap-2 rounded-xl bg-[#F8F6F1] border border-[#B89B5E] px-3 py-2.5 text-xs text-[#0F172A]">
+            <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
             <span>{imageError}</span>
           </div>
         )}
       </section>
 
       {/* Hair Condition Chips (3 groups) */}
-      <section className="space-y-4">
-        <h3 className="text-sm font-bold text-neutral-900">2. 내 모발 조건</h3>
+      <section className="rounded-2xl bg-white border border-[#E2E8F0] p-4 space-y-4">
+        <h3 className="text-[15px] font-bold text-[#0F172A] tracking-tight">
+          2. 내 모발 조건
+        </h3>
 
         {/* 1. 모질 */}
         <div className="space-y-2">
-          <p className="text-xs text-neutral-500 font-medium">모질</p>
+          <p className="text-xs text-[#64748B] font-semibold">모질</p>
           <div className="flex flex-wrap gap-2">
             {TEXTURES.map((texture) => {
               const active = hairTexture === texture;
@@ -194,8 +218,8 @@ export default function StepProfileInput({
                   onClick={() => onTextureChange(texture)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
                     active
-                      ? "bg-neutral-900 text-white border-neutral-900"
-                      : "bg-white text-neutral-700 border-neutral-200 hover:bg-neutral-50"
+                      ? "bg-[#0F172A] text-[#F8F6F1] border-[#0F172A]"
+                      : "bg-[#F8F6F1] text-[#334155] border-[#E2E8F0] hover:border-[#64748B]"
                   }`}
                 >
                   {texture}
@@ -207,7 +231,7 @@ export default function StepProfileInput({
 
         {/* 2. 숱 */}
         <div className="space-y-2">
-          <p className="text-xs text-neutral-500 font-medium">숱</p>
+          <p className="text-xs text-[#64748B] font-semibold">숱</p>
           <div className="flex flex-wrap gap-2">
             {VOLUME_OPTIONS.map((option) => {
               const active = hairDensity === option.value;
@@ -218,8 +242,8 @@ export default function StepProfileInput({
                   onClick={() => onDensityChange(option.value)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
                     active
-                      ? "bg-neutral-900 text-white border-neutral-900"
-                      : "bg-white text-neutral-700 border-neutral-200 hover:bg-neutral-50"
+                      ? "bg-[#0F172A] text-[#F8F6F1] border-[#0F172A]"
+                      : "bg-[#F8F6F1] text-[#334155] border-[#E2E8F0] hover:border-[#64748B]"
                   }`}
                 >
                   {option.label}
@@ -231,7 +255,7 @@ export default function StepProfileInput({
 
         {/* 3. 굵기 */}
         <div className="space-y-2">
-          <p className="text-xs text-neutral-500 font-medium">굵기</p>
+          <p className="text-xs text-[#64748B] font-semibold">굵기</p>
           <div className="flex flex-wrap gap-2">
             {THICKNESS_OPTIONS.map((option) => {
               const active = hairThickness === option.value;
@@ -242,8 +266,8 @@ export default function StepProfileInput({
                   onClick={() => onThicknessChange(option.value)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
                     active
-                      ? "bg-neutral-900 text-white border-neutral-900"
-                      : "bg-white text-neutral-700 border-neutral-200 hover:bg-neutral-50"
+                      ? "bg-[#0F172A] text-[#F8F6F1] border-[#0F172A]"
+                      : "bg-[#F8F6F1] text-[#334155] border-[#E2E8F0] hover:border-[#64748B]"
                   }`}
                 >
                   {option.label}
@@ -255,35 +279,36 @@ export default function StepProfileInput({
       </section>
 
       {analyzeError && (
-        <div className="flex items-start gap-2 rounded-xl bg-rose-50 border border-rose-200 px-3 py-2.5 text-xs text-rose-700">
-          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+        <div className="flex items-start gap-2 rounded-xl bg-white border border-[#B89B5E] px-3 py-2.5 text-xs text-[#0F172A]">
+          <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
           <span>{analyzeError}</span>
         </div>
       )}
 
       {/* Sticky Bottom CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-20 pointer-events-none">
-        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-gradient-to-t from-white via-white to-transparent pointer-events-auto">
+        <div className="max-w-md mx-auto px-4 pb-4 pt-3 bg-[#F8F6F1]/95 backdrop-blur border-t border-[#E2E8F0] pointer-events-auto">
           <button
             type="button"
             disabled={!imageBase64 || isCompressing || isAnalyzing}
             onClick={onNext}
-            className="w-full py-3.5 px-4 rounded-xl bg-neutral-900 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:bg-neutral-800 active:scale-[0.99] transition disabled:opacity-40 disabled:cursor-not-allowed"
+            className="w-full py-3.5 px-4 rounded-xl bg-[#0F172A] text-[#F8F6F1] font-bold text-[15px] flex items-center justify-center gap-2 hover:bg-[#1E293B] active:scale-[0.99] transition disabled:opacity-40 disabled:cursor-not-allowed"
           >
             {isAnalyzing ? (
               <>
-                <Loader2 className="w-4 h-4 animate-spin" />
+                <Loader2 className="w-4 h-4 animate-spin text-[#B89B5E]" />
                 <span>얼굴형 비율 측정 및 진단 중...</span>
               </>
             ) : (
               <>
                 <span>다음: 내 얼굴형 무료 정밀 진단</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 text-[#B89B5E]" />
               </>
             )}
           </button>
         </div>
       </div>
+
       <CameraModal
         isOpen={isCameraOpen}
         onClose={() => setIsCameraOpen(false)}
