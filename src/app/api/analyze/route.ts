@@ -219,6 +219,9 @@ function buildMockDiagnosis(
     recommendedReasons: matchResult.recommendedReasons,
     avoidStyleId: matchResult.avoidStyleId,
     avoidReason: matchResult.avoidReason,
+    deltaUpper: metrics?.deltaUpper ?? null,
+    deltaMid: metrics?.deltaMid ?? null,
+    deltaLower: metrics?.deltaLower ?? null,
     harmonyMetrics: harmony,
     captureQuality: metrics?.captureQuality ?? null,
   };
@@ -416,6 +419,9 @@ ${JSON.stringify(availableStyles)}`;
           : fallback.recommendedReasons,
       avoidStyleId: finalAvoid,
       avoidReason: parsed.avoidReason || fallback.avoidReason,
+      deltaUpper: body.metrics?.deltaUpper ?? null,
+      deltaMid: body.metrics?.deltaMid ?? null,
+      deltaLower: body.metrics?.deltaLower ?? null,
       harmonyMetrics: body.metrics?.harmonyMetrics ?? null,
       captureQuality: body.metrics?.captureQuality ?? null,
     } satisfies AnalyzeResponse);

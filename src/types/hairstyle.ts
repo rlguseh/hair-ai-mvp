@@ -179,6 +179,9 @@ export interface AnalyzeResponse {
   recommendedReasons: Record<string, string>;
   avoidStyleId: string;
   avoidReason: string;
+  deltaUpper?: number | null;
+  deltaMid?: number | null;
+  deltaLower?: number | null;
   harmonyMetrics?: HarmonyMetrics | null;
   captureQuality?: CaptureQuality | null;
 }
