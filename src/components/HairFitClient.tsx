@@ -300,6 +300,7 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
             <StepStyleSelect
               hairstyles={hairstyles}
               recommendedStyleIds={analysisResult?.recommendedStyleIds ?? []}
+              recommendedReasons={analysisResult?.recommendedReasons ?? {}}
               imageBase64={imageBase64}
               hairTexture={hairTexture}
               hairDensity={hairDensity}
@@ -332,6 +333,11 @@ export default function HairFitClient({ initialMockMode }: HairFitClientProps) {
               isMock={resultIsMock}
               styleName={resultStyleName}
               selectedStyle={customStyleText.trim() ? null : selectedStyle}
+              matchedReason={
+                !customStyleText.trim() && selectedStyleId
+                  ? analysisResult?.recommendedReasons?.[selectedStyleId] ?? null
+                  : null
+              }
               customOrder={customStyleText.trim() ? resultCustomOrder : null}
               faceShape={selectedFaceShape}
               midFaceBand={selectedMidFaceBand}

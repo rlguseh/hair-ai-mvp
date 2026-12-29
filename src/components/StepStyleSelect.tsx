@@ -26,6 +26,7 @@ const MAX_CUSTOM_LENGTH = 150;
 interface StepStyleSelectProps {
   hairstyles: Hairstyle[];
   recommendedStyleIds?: string[];
+  recommendedReasons?: Record<string, string>;
   imageBase64: string;
   hairTexture: HairTexture;
   hairDensity: HairDensity;
@@ -42,6 +43,7 @@ interface StepStyleSelectProps {
 export default function StepStyleSelect({
   hairstyles,
   recommendedStyleIds = [],
+  recommendedReasons = {},
   imageBase64,
   hairTexture,
   hairDensity,
@@ -188,7 +190,9 @@ export default function StepStyleSelect({
                 </p>
 
                 <p className="text-xs text-[#64748B] leading-snug">
-                  {style.oneLineSummary}
+                  {isRecommended && recommendedReasons[style.id]
+                    ? recommendedReasons[style.id]
+                    : style.oneLineSummary}
                 </p>
 
                 <div className="flex items-center gap-2 flex-wrap pt-0.5">

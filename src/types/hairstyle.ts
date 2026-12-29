@@ -12,6 +12,24 @@ export type HairThickness = "thin" | "medium" | "thick";
 export type FitLevel = "상" | "중" | "하";
 export type DownPermLevel = "필수" | "권장" | "뜨면 권장" | "선택" | "불필요";
 
+export type OccupancyLevel = "spacious" | "balanced" | "concentrated";
+export type BrowEyeGap = "close" | "balanced" | "wide";
+export type EyeTilt = "slightly_up" | "neutral" | "slightly_down";
+export type LowerThirdBalance =
+  | "balanced"
+  | "philtrum_emphasized"
+  | "chin_emphasized";
+export type JawlineShape = "curved" | "balanced" | "angular";
+export type CaptureConfidence = "high" | "medium";
+
+export interface StyleMatchProfile {
+  goodForOccupancy: OccupancyLevel[];
+  goodForJawline: JawlineShape[];
+  browOpenBenefit: "open" | "cover" | "balanced";
+  balancesLowerThird: LowerThirdBalance[];
+  sideVolumeRole: "press" | "add_width" | "balanced";
+}
+
 export interface LengthSpec {
   side: string;
   frontTop: string;
@@ -46,6 +64,7 @@ export interface Hairstyle {
   thicknessNotes: Record<HairThickness, ThicknessNote>;
   lengthSpec: LengthSpec;
   orderChecklist: string[];
+  matchProfile: StyleMatchProfile;
   barberScript: string;
   pros: string[];
   cons: string[];
@@ -75,6 +94,47 @@ export interface DebugLandmarks {
 
 export type MidFaceBand = "짧은 편" | "평균 범위" | "긴 편";
 
+export interface CaptureQuality {
+  confidence: CaptureConfidence;
+  reasons: string[];
+  warnings: string[];
+  rollDeg: number;
+  yawDeg: number;
+  pitchDeg: number;
+  faceHeightRatio: number;
+  upperOccludedRisk: boolean;
+}
+
+export interface HarmonyMetrics {
+  featureOccupancy: {
+    level: OccupancyLevel;
+    horizontalRatio: number;
+    verticalRatio: number;
+    summary: string;
+  };
+  browEyeHarmony: {
+    gapLevel: BrowEyeGap;
+    gapToIpdRatio: number;
+    eyeTilt: EyeTilt;
+    eyeTiltDeg: number;
+    summary: string;
+  };
+  lowerThirdSplit: {
+    balance: LowerThirdBalance;
+    philtrumRatio: number;
+    chinRatio: number;
+    philtrumPct: number;
+    chinPct: number;
+    summary: string;
+  };
+  jawlineShape: {
+    shape: JawlineShape;
+    jawAngleDeg: number;
+    taperRatio: number;
+    summary: string;
+  };
+}
+
 export interface FaceMetrics {
   upperRatio: number;
   midRatio: number;
@@ -95,6 +155,9 @@ export interface FaceMetrics {
   pitchDeg: number;
   faceHeightRatio: number;
   distanceWarning: boolean;
+  upperOccludedRisk: boolean;
+  captureQuality: CaptureQuality;
+  harmonyMetrics: HarmonyMetrics;
   headlineVerdict: string;
 }
 
@@ -116,4 +179,6 @@ export interface AnalyzeResponse {
   recommendedReasons: Record<string, string>;
   avoidStyleId: string;
   avoidReason: string;
+  harmonyMetrics?: HarmonyMetrics | null;
+  captureQuality?: CaptureQuality | null;
 }

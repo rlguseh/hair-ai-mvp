@@ -15,6 +15,8 @@ import type {
   DebugLandmarks,
   FaceMetrics,
   Hairstyle,
+  JawlineShape,
+  OccupancyLevel,
 } from "@/types/hairstyle";
 import FaceDebugOverlay from "@/components/FaceDebugOverlay";
 
@@ -39,6 +41,18 @@ function formatDelta(val: number): string {
   return val >= 0 ? `+${val.toFixed(1)}%p` : `${val.toFixed(1)}%p`;
 }
 
+function occupancyBadge(level: OccupancyLevel): string {
+  if (level === "spacious") return "여백 여유";
+  if (level === "concentrated") return "중심 집중";
+  return "균형 배치";
+}
+
+function jawlineBadge(shape: JawlineShape): string {
+  if (shape === "angular") return "직선·각진형";
+  if (shape === "curved") return "곡선형";
+  return "자연형";
+}
+
 export default function StepAnalysis({
   imageBase64,
   analysis,
@@ -58,10 +72,10 @@ export default function StepAnalysis({
   const [showDebug, setShowDebug] = useState<boolean>(false);
   const isDev = process.env.NODE_ENV === "development";
 
-  // Quality Gate Failed -> Clean Retake Card
+  // Hard Reject -> Clean Retake Card with 2-line general selfie tips
   if (qualityGateFailed) {
     return (
-      <div className="px-4 py-6 space-y-5 pb-28">
+      <div className="px-4 py-6 space-y-5 pb-32">
         <div className="flex items-center justify-between">
           <button
             type="button"
@@ -88,6 +102,12 @@ export default function StepAnalysis({
             </p>
           </div>
 
+          <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-3 text-xs text-[#334155] text-left space-y-1">
+            <p className="font-semibold text-[#0F172A]">셀카 촬영 가이드</p>
+            <p>• 팔을 쭉 편 눈높이 정면에서 촬영해 주세요</p>
+            <p>• 입을 다문 무표정 상태에서 비율이 가장 정확합니다</p>
+          </div>
+
           <button
             type="button"
             onClick={onBack}
@@ -108,6 +128,9 @@ export default function StepAnalysis({
     .filter((h): h is Hairstyle => Boolean(h));
 
   const avoidStyle = hairstyles.find((h) => h.id === analysis.avoidStyleId);
+  const harmony = metrics?.harmonyMetrics ?? analysis.harmonyMetrics ?? null;
+  const captureQuality =
+    metrics?.captureQuality ?? analysis.captureQuality ?? null;
 
   return (
     <div className="px-4 py-4 space-y-4 pb-32">
@@ -149,7 +172,7 @@ export default function StepAnalysis({
         />
       )}
 
-      {/* Distance / Fallback Notice */}
+      {/* Fallback notice (only when MediaPipe couldn't run) */}
       {fallbackMessage && (
         <div className="flex items-start gap-2 rounded-xl bg-white border border-[#B89B5E] px-3 py-2.5 text-xs text-[#0F172A]">
           <Info className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
@@ -168,9 +191,17 @@ export default function StepAnalysis({
               중안부 {formatDelta(metrics.deltaMid)} ({metrics.midFaceBand})
             </span>
           )}
-          <span className="text-[11px] font-medium text-[#64748B] ml-auto">
-            종합 균형 요약
-          </span>
+          {captureQuality?.confidence === "medium" ? (
+            <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-[#F8F6F1] border border-[#B89B5E]/60 text-[#334155] ml-auto">
+              셀카 각도 자동 보정 적용
+            </span>
+          ) : (
+            metrics && (
+              <span className="text-[11px] font-medium text-[#64748B] ml-auto">
+                정면 계측 완료
+              </span>
+            )
+          )}
         </div>
 
         <h2 className="text-[17px] font-bold text-[#0F172A] tracking-tight leading-snug">
@@ -185,7 +216,6 @@ export default function StepAnalysis({
             얼굴 비율 정량 계측
           </h3>
 
-          {/* 3-part ratio bar + responsive labels */}
           <div className="space-y-2">
             <div className="grid grid-cols-3 gap-1 text-center">
               <div className="rounded-lg bg-[#F8F6F1] px-1.5 py-1">
@@ -233,7 +263,6 @@ export default function StepAnalysis({
             </div>
           </div>
 
-          {/* Row 1 (3 cols): Forehead / Cheek / Jaw */}
           <div className="grid grid-cols-3 gap-2">
             <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 text-center">
               <span className="text-[10px] text-[#64748B] block">
@@ -259,7 +288,6 @@ export default function StepAnalysis({
             </div>
           </div>
 
-          {/* Row 2 (2 cols): Length-to-width / Symmetry */}
           <div className="grid grid-cols-2 gap-2">
             <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 text-center">
               <span className="text-[10px] text-[#64748B] block">
@@ -285,13 +313,91 @@ export default function StepAnalysis({
         </section>
       )}
 
+      {/* NEW COMPACT CARD: 이목구비 조화 · 라인 진단 (2x2 Grid) */}
+      {harmony && (
+        <section className="rounded-2xl border border-[#E2E8F0] bg-white p-4 space-y-3">
+          <h3 className="text-xs font-bold text-[#0F172A] tracking-tight">
+            이목구비 조화 · 라인 진단
+          </h3>
+
+          <div className="grid grid-cols-2 gap-2">
+            {/* 1. 여백 배치 */}
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 space-y-1">
+              <div className="flex items-center justify-between gap-1">
+                <span className="text-[10px] font-bold text-[#64748B]">
+                  여백 배치
+                </span>
+                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#0F172A] text-[#F8F6F1]">
+                  {occupancyBadge(harmony.featureOccupancy.level)}
+                </span>
+              </div>
+              <p className="text-[11px] text-[#334155] leading-snug">
+                {harmony.featureOccupancy.summary}
+              </p>
+            </div>
+
+            {/* 2. 눈썹·눈 라인 */}
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 space-y-1">
+              <div className="flex items-center justify-between gap-1">
+                <span className="text-[10px] font-bold text-[#64748B]">
+                  눈썹·눈 라인
+                </span>
+                <span className="text-[10px] font-bold text-[#B89B5E]">
+                  {harmony.browEyeHarmony.eyeTiltDeg >= 0 ? "+" : ""}
+                  {harmony.browEyeHarmony.eyeTiltDeg}°
+                </span>
+              </div>
+              <p className="text-[11px] text-[#334155] leading-snug">
+                {harmony.browEyeHarmony.summary}
+              </p>
+            </div>
+
+            {/* 3. 하안부 내부 */}
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 space-y-1">
+              <div className="flex items-center justify-between gap-1">
+                <span className="text-[10px] font-bold text-[#64748B]">
+                  하안부 내부
+                </span>
+                <span className="text-[10px] font-bold text-[#0F172A]">
+                  {harmony.lowerThirdSplit.philtrumPct} :{" "}
+                  {harmony.lowerThirdSplit.chinPct}
+                </span>
+              </div>
+              <p className="text-[11px] text-[#334155] leading-snug">
+                {harmony.lowerThirdSplit.summary}
+              </p>
+            </div>
+
+            {/* 4. 정면 턱선 */}
+            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] p-2.5 space-y-1">
+              <div className="flex items-center justify-between gap-1">
+                <span className="text-[10px] font-bold text-[#64748B]">
+                  정면 턱선
+                </span>
+                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white border border-[#E2E8F0] text-[#0F172A]">
+                  {jawlineBadge(harmony.jawlineShape.shape)}
+                </span>
+              </div>
+              <p className="text-[11px] text-[#334155] leading-snug">
+                테이퍼 {harmony.jawlineShape.taperRatio} ·{" "}
+                {harmony.jawlineShape.jawAngleDeg}°
+              </p>
+            </div>
+          </div>
+
+          <p className="text-[10px] text-[#64748B] text-center">
+            정면 픽셀 계측 · 좌우 반전·각도 자동 보정 적용 (코 폭·입술 두께
+            미반영)
+          </p>
+        </section>
+      )}
+
       {/* CARD 3: 종합 스타일링 진단 (3단 구조 + 피할 방향) */}
       <section className="rounded-2xl border border-[#E2E8F0] bg-white p-4 space-y-4">
         <h3 className="text-[15px] font-bold text-[#0F172A] tracking-tight">
           종합 스타일링 진단
         </h3>
 
-        {/* 01 현재 얼굴형의 강점 */}
         <div className="space-y-1.5">
           <h4 className="text-xs font-bold text-[#0F172A]">
             <span className="text-[#B89B5E] mr-1">01</span>현재 얼굴형의 강점
@@ -309,7 +415,6 @@ export default function StepAnalysis({
           </ul>
         </div>
 
-        {/* 02 현재 스타일·모발의 강점 */}
         <div className="space-y-1.5">
           <h4 className="text-xs font-bold text-[#0F172A]">
             <span className="text-[#B89B5E] mr-1">02</span>현재 스타일·모발의
@@ -328,7 +433,6 @@ export default function StepAnalysis({
           </ul>
         </div>
 
-        {/* 03 이렇게 바꾸면 더 좋아집니다 */}
         <div className="space-y-2">
           <h4 className="text-xs font-bold text-[#0F172A]">
             <span className="text-[#B89B5E] mr-1">03</span>이렇게 바꾸면 더
@@ -354,7 +458,6 @@ export default function StepAnalysis({
           </div>
         </div>
 
-        {/* 피하면 좋은 방향 */}
         <div className="rounded-xl border border-[#E2E8F0] bg-[#F8F6F1] p-3 space-y-1">
           <span className="text-[11px] font-bold text-[#0F172A] block">
             피하면 좋은 방향
@@ -391,17 +494,18 @@ export default function StepAnalysis({
                 </span>
               </div>
 
-              <div className="flex items-start gap-1.5 rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] font-semibold">
+              <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] leading-relaxed">
+                <strong className="text-[#0F172A]">내 조건 매칭:</strong>{" "}
+                {analysis.recommendedReasons[style.id] ?? style.oneLineSummary}
+              </div>
+
+              <div className="flex items-start gap-1.5 text-[11px] text-[#334155] font-medium">
                 <Heart className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#B89B5E]" />
                 <span>
                   <strong className="text-[#B89B5E]">여자 시선 포인트:</strong>{" "}
                   {style.femaleAppealPoint}
                 </span>
               </div>
-
-              <p className="text-xs text-[#64748B] leading-relaxed">
-                {analysis.recommendedReasons[style.id] ?? style.oneLineSummary}
-              </p>
             </button>
           ))}
         </div>

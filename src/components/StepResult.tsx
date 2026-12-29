@@ -35,6 +35,7 @@ interface StepResultProps {
   isMock: boolean;
   styleName: string;
   selectedStyle: Hairstyle | null;
+  matchedReason?: string | null;
   customOrder: CustomOrder | null;
   faceShape: FaceShape;
   midFaceBand: MidFaceBand;
@@ -51,6 +52,7 @@ export default function StepResult({
   isMock,
   styleName,
   selectedStyle,
+  matchedReason,
   customOrder,
   faceShape,
   midFaceBand,
@@ -148,14 +150,22 @@ export default function StepResult({
           </h2>
 
           {selectedStyle && (
-            <div className="flex items-start gap-2 rounded-xl bg-[#F8F6F1] border border-[#B89B5E]/60 px-3 py-2.5">
-              <Heart className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
-              <p className="text-xs text-[#0F172A] font-semibold leading-snug">
-                <span className="text-[#B89B5E] font-bold">
-                  여자 시선 포인트 ·{" "}
-                </span>
-                {selectedStyle.femaleAppealPoint}
-              </p>
+            <div className="space-y-2">
+              {matchedReason && (
+                <p className="text-xs text-[#334155] bg-[#F8F6F1] border border-[#E2E8F0] rounded-xl px-3 py-2 leading-snug">
+                  <strong className="text-[#0F172A]">내 조건 매칭 · </strong>
+                  {matchedReason}
+                </p>
+              )}
+              <div className="flex items-start gap-2 rounded-xl bg-[#F8F6F1] border border-[#B89B5E]/60 px-3 py-2.5">
+                <Heart className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
+                <p className="text-xs text-[#0F172A] font-semibold leading-snug">
+                  <span className="text-[#B89B5E] font-bold">
+                    여자 시선 포인트 ·{" "}
+                  </span>
+                  {selectedStyle.femaleAppealPoint}
+                </p>
+              </div>
             </div>
           )}
         </div>

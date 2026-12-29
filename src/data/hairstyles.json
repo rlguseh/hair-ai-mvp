@@ -64,7 +64,24 @@
       "뒷머리: 자연스러운 상고 (깔끔하게 연결)",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "이마를 반만 드러내 깔끔하고 세련된 도시남 인상을 줌"
+    "femaleAppealPoint": "이마를 반만 드러내 깔끔하고 세련된 도시남 인상을 줌",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "balanced",
+        "concentrated"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "chin_emphasized"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "as-perm-6-4",
@@ -132,7 +149,23 @@
       "뒷머리: 뒷볼륨 살린 낮은~중간 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "눈썹과 이마가 은은히 보여 부드럽고 다정한 첫인상 형성"
+    "femaleAppealPoint": "눈썹과 이마가 은은히 보여 부드럽고 다정한 첫인상 형성",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "philtrum_emphasized"
+      ],
+      "sideVolumeRole": "balanced"
+    }
   },
   {
     "id": "parted-perm-5-5",
@@ -200,7 +233,23 @@
       "뒷머리: 무게감 살짝 있는 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "광대와 턱선을 자연스럽게 감싸 차분하고 감성적인 분위기 강조"
+    "femaleAppealPoint": "광대와 턱선을 자연스럽게 감싸 차분하고 감성적인 분위기 강조",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "angular",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "chin_emphasized"
+      ],
+      "sideVolumeRole": "add_width"
+    }
   },
   {
     "id": "see-through-dandy-cut",
@@ -267,7 +316,23 @@
       "뒷머리: 뒷머리 뭉치지 않는 상고",
       "다운펌: 권장"
     ],
-    "femaleAppealPoint": "눈썹 선을 가볍게 덮어 인상이 부드럽고 어려 보임"
+    "femaleAppealPoint": "눈썹 선을 가볍게 덮어 인상이 부드럽고 어려 보임",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "philtrum_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "balanced"
+    }
   },
   {
     "id": "ivy-league-cut",
@@ -335,7 +400,23 @@
       "뒷머리: 높지 않은 깔끔한 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "짧고 정돈된 옆선으로 단정하고 자기관리 잘하는 느낌 전달"
+    "femaleAppealPoint": "짧고 정돈된 옆선으로 단정하고 자기관리 잘하는 느낌 전달",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "chin_emphasized"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "drop-cut",
@@ -402,7 +483,23 @@
       "뒷머리: 깔끔하게 떨어지는 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "M자·헤어라인을 자연스럽게 커버하면서 깔끔한 남성미 강조"
+    "femaleAppealPoint": "M자·헤어라인을 자연스럽게 커버하면서 깔끔한 남성미 강조",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "philtrum_emphasized"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "french-crop-cut",
@@ -470,7 +567,23 @@
       "뒷머리: 짧고 단정한 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "군더더기 없는 짧은 라인으로 담백하고 신뢰감 있는 이미지"
+    "femaleAppealPoint": "군더더기 없는 짧은 라인으로 담백하고 신뢰감 있는 이미지",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "concentrated"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "philtrum_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "leaf-cut",
@@ -538,7 +651,23 @@
       "뒷머리: 목선 덮되 뭉치지 않게 가볍게",
       "다운펌: 선택"
     ],
-    "femaleAppealPoint": "귀와 목선을 따라 흐르는 결이 여유롭고 분위기 있는 인상 연출"
+    "femaleAppealPoint": "귀와 목선을 따라 흐르는 결이 여유롭고 분위기 있는 인상 연출",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "angular",
+        "balanced"
+      ],
+      "browOpenBenefit": "balanced",
+      "balancesLowerThird": [
+        "chin_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "add_width"
+    }
   },
   {
     "id": "shadow-perm",
@@ -606,7 +735,23 @@
       "뒷머리: 볼륨 살린 자연스러운 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "과하지 않은 굵은 볼륨으로 친근하고 훈훈한 데일리 룩 완성"
+    "femaleAppealPoint": "과하지 않은 굵은 볼륨으로 친근하고 훈훈한 데일리 룩 완성",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "philtrum_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "add_width"
+    }
   },
   {
     "id": "spin-swallow-perm",
@@ -674,7 +819,23 @@
       "뒷머리: 뜨지 않게 정리한 상고",
       "다운펌: 권장"
     ],
-    "femaleAppealPoint": "가벼운 텍스처가 살아있어 스타일링에 신경 쓴 센스 있는 느낌"
+    "femaleAppealPoint": "가벼운 텍스처가 살아있어 스타일링에 신경 쓴 센스 있는 느낌",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "philtrum_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "balanced"
+    }
   },
   {
     "id": "slick-back-pomade",
@@ -742,7 +903,23 @@
       "뒷머리: 깔끔하게 올린 상고/테이퍼",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "이마를 시원하게 드러내 믿음직하고 젠틀한 수트핏 강조"
+    "femaleAppealPoint": "이마를 시원하게 드러내 믿음직하고 젠틀한 수트핏 강조",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "pillar-cut",
@@ -809,7 +986,23 @@
       "뒷머리: 목선 가볍게 정리 (세미 상고)",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "옆머리를 눌러 깔끔하고 단정한 느낌에 세련된 포인트 추가"
+    "femaleAppealPoint": "옆머리를 눌러 깔끔하고 단정한 느낌에 세련된 포인트 추가",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "chin_emphasized"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "textured-cut",
@@ -876,7 +1069,23 @@
       "뒷머리: 뒷통수 볼륨 살린 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "자연스러운 가닥 질감으로 꾸미지 않은 듯 깔끔한 호감형 인상"
+    "femaleAppealPoint": "자연스러운 가닥 질감으로 꾸미지 않은 듯 깔끔한 호감형 인상",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "philtrum_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "balanced"
+    }
   },
   {
     "id": "soft-mohawk",
@@ -943,7 +1152,22 @@
       "뒷머리: 깔끔하고 짧은 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "깔끔한 옆선과 활동적인 탑 볼륨으로 건강하고 듬직한 느낌"
+    "femaleAppealPoint": "깔끔한 옆선과 활동적인 탑 볼륨으로 건강하고 듬직한 느낌",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "hippie-wave-perm",
@@ -1011,7 +1235,22 @@
       "뒷머리: 목선 덮는 레이어드 기장",
       "다운펌: 선택"
     ],
-    "femaleAppealPoint": "부드러운 웨이브가 개성과 자유로운 감성을 자연스럽게 부각"
+    "femaleAppealPoint": "부드러운 웨이브가 개성과 자유로운 감성을 자연스럽게 부각",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious"
+      ],
+      "goodForJawline": [
+        "angular",
+        "balanced"
+      ],
+      "browOpenBenefit": "cover",
+      "balancesLowerThird": [
+        "chin_emphasized",
+        "philtrum_emphasized"
+      ],
+      "sideVolumeRole": "add_width"
+    }
   },
   {
     "id": "comma-hair",
@@ -1078,7 +1317,24 @@
       "뒷머리: 단정한 볼륨 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "안쪽으로 감기는 앞머리 곡선이 로맨틱하고 정돈된 인상 연출"
+    "femaleAppealPoint": "안쪽으로 감기는 앞머리 곡선이 로맨틱하고 정돈된 인상 연출",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "balanced",
+        "spacious"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced",
+        "angular"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced",
+        "chin_emphasized"
+      ],
+      "sideVolumeRole": "balanced"
+    }
   },
   {
     "id": "soft-mullet",
@@ -1146,7 +1402,23 @@
       "뒷머리: 뒷머리(네이프) 목선 따라 길게 유지",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "슬림한 옆선과 목선 연결이 트렌디하고 센스 있는 분위기 강조"
+    "femaleAppealPoint": "슬림한 옆선과 목선 연결이 트렌디하고 센스 있는 분위기 강조",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "spacious",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "angular",
+        "balanced"
+      ],
+      "browOpenBenefit": "balanced",
+      "balancesLowerThird": [
+        "chin_emphasized",
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "crew-cut",
@@ -1213,7 +1485,22 @@
       "뒷머리: 짧고 단단한 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "이목구비가 또렷해 보이고 군더더기 없이 청결한 첫인상"
+    "femaleAppealPoint": "이목구비가 또렷해 보이고 군더더기 없이 청결한 첫인상",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated",
+        "balanced"
+      ],
+      "goodForJawline": [
+        "curved",
+        "balanced"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   },
   {
     "id": "buzz-cut",
@@ -1281,6 +1568,20 @@
       "뒷머리: 자연스러운 테이퍼드/페이드",
       "다운펌: 불필요"
     ],
-    "femaleAppealPoint": "담백하고 미니멀한 실루엣으로 선명하고 남자다운 매력 강조"
+    "femaleAppealPoint": "담백하고 미니멀한 실루엣으로 선명하고 남자다운 매력 강조",
+    "matchProfile": {
+      "goodForOccupancy": [
+        "concentrated"
+      ],
+      "goodForJawline": [
+        "curved",
+        "angular"
+      ],
+      "browOpenBenefit": "open",
+      "balancesLowerThird": [
+        "balanced"
+      ],
+      "sideVolumeRole": "press"
+    }
   }
 ]
