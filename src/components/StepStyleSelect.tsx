@@ -73,7 +73,7 @@ export default function StepStyleSelect({
       : customStyleText.trim().length > 0;
 
   return (
-    <div className="px-4 py-4 space-y-4 pb-28">
+    <div className="px-4 py-4 space-y-4 pb-32">
       {/* Top Bar: Back + Uploaded Thumbnail + Selected Hair Badges */}
       <div className="flex items-center justify-between gap-2 bg-white border border-[#E2E8F0] rounded-xl p-2.5">
         <button
@@ -185,15 +185,21 @@ export default function StepStyleSelect({
                   )}
                 </div>
 
-                <p className="text-xs text-[#B89B5E] font-semibold leading-snug">
-                  여자 시선 포인트 · {style.femaleAppealPoint}
-                </p>
+                <div className="border-l-2 border-[#B89B5E] pl-2.5 space-y-0.5">
+                  <span className="text-[10px] font-bold text-[#B89B5E] block">
+                    변화 포인트
+                  </span>
+                  <p className="text-xs font-medium text-[#0F172A] leading-snug">
+                    {style.visualChangePoint}
+                  </p>
+                </div>
 
-                <p className="text-xs text-[#64748B] leading-snug">
-                  {isRecommended && recommendedReasons[style.id]
-                    ? recommendedReasons[style.id]
-                    : style.oneLineSummary}
-                </p>
+                {isRecommended && recommendedReasons[style.id] && (
+                  <p className="text-xs text-[#334155] leading-snug">
+                    <strong className="text-[#0F172A]">내 조건 매칭:</strong>{" "}
+                    {recommendedReasons[style.id]}
+                  </p>
+                )}
 
                 <div className="flex items-center gap-2 flex-wrap pt-0.5">
                   <span className="inline-flex items-center gap-1 text-[11px] text-[#334155] font-medium">
@@ -303,9 +309,13 @@ export default function StepStyleSelect({
               </button>
             </div>
 
-            <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] font-medium">
-              <strong className="text-[#B89B5E]">여자 시선 포인트:</strong>{" "}
-              {previewStyle.femaleAppealPoint}
+            <div className="border-l-2 border-[#B89B5E] pl-2.5 space-y-0.5">
+              <span className="text-[10px] font-bold text-[#B89B5E] block">
+                변화 포인트
+              </span>
+              <p className="text-xs text-[#0F172A] font-medium leading-snug">
+                {previewStyle.visualChangePoint}
+              </p>
             </div>
 
             <div className="flex flex-wrap gap-1.5 text-[11px]">

@@ -11,7 +11,6 @@ import {
   RotateCcw,
   Camera,
   MoveHorizontal,
-  Heart,
   Scissors,
 } from "lucide-react";
 import type {
@@ -125,7 +124,7 @@ export default function StepResult({
   }
 
   return (
-    <div className="px-4 py-4 space-y-4 pb-28">
+    <div className="px-4 py-4 space-y-4 pb-32">
       {/* Capture-Ready 2-Tier Viral Card */}
       <article className="rounded-2xl border border-[#E2E8F0] bg-white overflow-hidden">
         {/* TIER 1: Core Header (Face Shape + Midface + Style Name + Female Appeal Point) */}
@@ -150,22 +149,21 @@ export default function StepResult({
           </h2>
 
           {selectedStyle && (
-            <div className="space-y-2">
+            <div className="space-y-2.5">
+              <div className="border-l-2 border-[#B89B5E] pl-2.5 space-y-0.5">
+                <span className="text-[10px] font-bold text-[#B89B5E] block">
+                  변화 포인트
+                </span>
+                <p className="text-[15px] text-[#0F172A] font-medium leading-snug">
+                  {selectedStyle.visualChangePoint}
+                </p>
+              </div>
               {matchedReason && (
                 <p className="text-xs text-[#334155] bg-[#F8F6F1] border border-[#E2E8F0] rounded-xl px-3 py-2 leading-snug">
                   <strong className="text-[#0F172A]">내 조건 매칭 · </strong>
                   {matchedReason}
                 </p>
               )}
-              <div className="flex items-start gap-2 rounded-xl bg-[#F8F6F1] border border-[#B89B5E]/60 px-3 py-2.5">
-                <Heart className="w-4 h-4 shrink-0 mt-0.5 text-[#B89B5E]" />
-                <p className="text-xs text-[#0F172A] font-semibold leading-snug">
-                  <span className="text-[#B89B5E] font-bold">
-                    여자 시선 포인트 ·{" "}
-                  </span>
-                  {selectedStyle.femaleAppealPoint}
-                </p>
-              </div>
             </div>
           )}
         </div>

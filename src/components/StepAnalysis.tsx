@@ -7,7 +7,7 @@ import {
   AlertTriangle,
   CheckCircle2,
   Camera,
-  Heart,
+  ChevronDown,
   Info,
 } from "lucide-react";
 import type {
@@ -70,7 +70,14 @@ export default function StepAnalysis({
   onBack,
 }: StepAnalysisProps) {
   const [showDebug, setShowDebug] = useState<boolean>(false);
+  const [expandedOrderIds, setExpandedOrderIds] = useState<
+    Record<string, boolean>
+  >({});
   const isDev = process.env.NODE_ENV === "development";
+
+  function toggleOrderSummary(id: string) {
+    setExpandedOrderIds((prev) => ({ ...prev, [id]: !prev[id] }));
+  }
 
   // Hard Reject -> Clean Retake Card with 2-line general selfie tips
   if (qualityGateFailed) {
@@ -477,37 +484,91 @@ export default function StepAnalysis({
           <span className="text-xs text-[#64748B]">누르면 바로 선택</span>
         </div>
 
-        <div className="space-y-2.5">
-          {recommendedStyles.map((style) => (
-            <button
-              key={style.id}
-              type="button"
-              onClick={() => onSelectRecommendedStyle(style.id)}
-              className="w-full text-left rounded-2xl border border-[#E2E8F0] bg-white hover:border-[#0F172A] p-4 transition space-y-2"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-base font-bold text-[#0F172A] tracking-tight">
-                  {style.name}
-                </span>
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#0F172A] text-[#B89B5E]">
-                  맞춤 추천
-                </span>
-              </div>
+        <div className="space-y-3">
+          {recommendedStyles.map((style) => {
+            const isExpanded = Boolean(expandedOrderIds[style.id]);
+            return (
+              <div
+                key={style.id}
+                role="button"
+                tabIndex={0}
+                onClick={() => onSelectRecommendedStyle(style.id)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    onSelectRecommendedStyle(style.id);
+                  }
+                }}
+                className="w-full text-left rounded-2xl border border-[#E2E8F0] bg-white hover:border-[#0F172A] p-4 transition space-y-3 cursor-pointer"
+              >
+                {/* ① 상단: 스타일명 + 맞춤 추천 배지 */}
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[17px] font-bold text-[#0F172A] tracking-tight truncate">
+                    {style.name}
+                  </span>
+                  <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#0F172A] text-[#B89B5E] shrink-0">
+                    맞춤 추천
+                  </span>
+                </div>
 
-              <div className="rounded-xl bg-[#F8F6F1] border border-[#E2E8F0] px-3 py-2 text-xs text-[#0F172A] leading-relaxed">
-                <strong className="text-[#0F172A]">내 조건 매칭:</strong>{" "}
-                {analysis.recommendedReasons[style.id] ?? style.oneLineSummary}
-              </div>
+                {/* ② 변화 포인트 (고정 1층: 좌측 Muted Gold 바) */}
+                <div className="border-l-2 border-[#B89B5E] pl-2.5 space-y-0.5">
+                  <span className="text-[10px] font-bold text-[#B89B5E] block">
+                    변화 포인트
+                  </span>
+                  <p className="text-[15px] font-medium text-[#0F172A] leading-snug">
+                    {style.visualChangePoint}
+                  </p>
+                </div>
 
-              <div className="flex items-start gap-1.5 text-[11px] text-[#334155] font-medium">
-                <Heart className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#B89B5E]" />
-                <span>
-                  <strong className="text-[#B89B5E]">여자 시선 포인트:</strong>{" "}
-                  {style.femaleAppealPoint}
-                </span>
+                {/* ③ 내 조건 매칭 (동적 2층) */}
+                <div className="space-y-0.5">
+                  <span className="text-[10px] font-bold text-[#64748B] block">
+                    내 조건 매칭
+                  </span>
+                  <p className="text-[15px] text-[#334155] leading-snug">
+                    {analysis.recommendedReasons[style.id]}
+                  </p>
+                </div>
+
+                {/* ④ 오더지 요약 칩 (접힘 토글) */}
+                <div className="pt-0.5">
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      toggleOrderSummary(style.id);
+                    }}
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#64748B] hover:text-[#0F172A]"
+                  >
+                    <span>오더지 요약 보기</span>
+                    <ChevronDown
+                      className={`w-3.5 h-3.5 transition-transform ${
+                        isExpanded ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+
+                  {isExpanded && (
+                    <div
+                      onClick={(e) => e.stopPropagation()}
+                      className="mt-2 flex flex-wrap gap-1.5"
+                    >
+                      <span className="text-[11px] font-medium px-2 py-1 rounded-md bg-[#F8F6F1] border border-[#E2E8F0] text-[#334155]">
+                        윗머리: {style.orderSummary.topLength}
+                      </span>
+                      <span className="text-[11px] font-medium px-2 py-1 rounded-md bg-[#F8F6F1] border border-[#E2E8F0] text-[#334155]">
+                        옆머리: {style.orderSummary.sideLength}
+                      </span>
+                      <span className="text-[11px] font-medium px-2 py-1 rounded-md bg-[#F8F6F1] border border-[#E2E8F0] text-[#334155]">
+                        펌/질감: {style.orderSummary.permOrTexture}
+                      </span>
+                    </div>
+                  )}
+                </div>
               </div>
-            </button>
-          ))}
+            );
+          })}
         </div>
       </section>
 
@@ -526,9 +587,10 @@ export default function StepAnalysis({
         </section>
       )}
 
-      {/* Trust Note */}
-      <p className="text-[11px] text-[#64748B] text-center pt-1">
-        미용 전문가 일반 원칙 기반 (실제 여성 설문 데이터 연동 예정)
+      {/* Trust Note (Single footnote for recommendation section) */}
+      <p className="text-[11px] text-[#64748B] text-center pt-1 leading-relaxed">
+        미용 전문가 일반 원칙 기반 · 모질 및 손질 상태에 따라 실제 결과는
+        달라질 수 있습니다
       </p>
 
       {/* Sticky Bottom CTA */}

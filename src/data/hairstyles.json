@@ -64,8 +64,13 @@
       "뒷머리: 자연스러운 상고 (깔끔하게 연결)",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "이마를 반만 드러내 깔끔하고 세련된 도시남 인상을 줌",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "tight",
+      "topVolume": "medium",
+      "helpsMidFace": "lengthen",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "balanced",
         "concentrated"
@@ -75,12 +80,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "chin_emphasized"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "한쪽 이마는 넘기고 반대쪽은 내려, 비대칭 라인으로 시선을 위쪽으로 끌어올립니다.",
+    "orderSummary": {
+      "topLength": "눈썹선 7:3 비대칭",
+      "sideLength": "6~9mm 상고",
+      "permOrTexture": "전체 다운펌 필수"
     }
   },
   {
@@ -149,8 +159,13 @@
       "뒷머리: 뒷볼륨 살린 낮은~중간 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "눈썹과 이마가 은은히 보여 부드럽고 다정한 첫인상 형성",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "balanced",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": false,
+      "goodForThinHair": true,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -159,12 +174,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "philtrum_emphasized"
-      ],
-      "sideVolumeRole": "balanced"
+      ]
+    },
+    "visualChangePoint": "중앙 이마만 좁게 열고 양끝은 덮어, 다 드러내는 부담과 답답함을 동시에 줄입니다.",
+    "orderSummary": {
+      "topLength": "눈썹선~눈 위 6:4",
+      "sideLength": "9~12mm 정리",
+      "permOrTexture": "C컬 애즈펌"
     }
   },
   {
@@ -233,8 +253,13 @@
       "뒷머리: 무게감 살짝 있는 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "광대와 턱선을 자연스럽게 감싸 차분하고 감성적인 분위기 강조",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "wide",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": false,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -243,12 +268,17 @@
         "angular",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "chin_emphasized"
-      ],
-      "sideVolumeRole": "add_width"
+      ]
+    },
+    "visualChangePoint": "앞머리 양옆에 컬과 뿌리 굴곡을 만들어, 납작하게 눌린 앞모습에 입체감을 더합니다.",
+    "orderSummary": {
+      "topLength": "눈썹 아래~눈 윗선",
+      "sideLength": "9~12mm 정리",
+      "permOrTexture": "굵은 C·S컬 펌"
     }
   },
   {
@@ -316,8 +346,13 @@
       "뒷머리: 뒷머리 뭉치지 않는 상고",
       "다운펌: 권장"
     ],
-    "femaleAppealPoint": "눈썹 선을 가볍게 덮어 인상이 부드럽고 어려 보임",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "balanced",
+      "topVolume": "low",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": false,
+      "goodForThinHair": true,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -326,12 +361,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "philtrum_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "balanced"
+      ]
+    },
+    "visualChangePoint": "앞머리를 가르지 않고 눈썹선까지 내려, 사이사이 이마가 비쳐 답답함 없이 세로선을 나눕니다.",
+    "orderSummary": {
+      "topLength": "눈썹 살짝 덮음",
+      "sideLength": "12mm 내외 연결",
+      "permOrTexture": "가벼운 질감·다운펌"
     }
   },
   {
@@ -400,8 +440,13 @@
       "뒷머리: 높지 않은 깔끔한 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "짧고 정돈된 옆선으로 단정하고 자기관리 잘하는 느낌 전달",
     "matchProfile": {
+      "foreheadExposure": "open",
+      "sideVolume": "tight",
+      "topVolume": "high",
+      "helpsMidFace": "lengthen",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -410,12 +455,17 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "chin_emphasized"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "옆을 짧게 치고 앞머리를 위로 세워 이마를 드러내, 깔끔한 턱·윤곽선을 또렷하게 살립니다.",
+    "orderSummary": {
+      "topLength": "3~5cm 세움",
+      "sideLength": "6~9mm 페이드",
+      "permOrTexture": "매트 텍스처·다운펌"
     }
   },
   {
@@ -483,8 +533,13 @@
       "뒷머리: 깔끔하게 떨어지는 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "M자·헤어라인을 자연스럽게 커버하면서 깔끔한 남성미 강조",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "tight",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -493,12 +548,17 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "philtrum_emphasized"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "앞머리 중앙만 세우고 양옆 코너는 내려, 이마 라인을 정돈하며 시선을 위쪽으로 모읍니다.",
+    "orderSummary": {
+      "topLength": "눈썹 위 드롭라인",
+      "sideLength": "6~9mm 소프트페이드",
+      "permOrTexture": "텍스처·다운펌"
     }
   },
   {
@@ -567,8 +627,13 @@
       "뒷머리: 짧고 단정한 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "군더더기 없는 짧은 라인으로 담백하고 신뢰감 있는 이미지",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "tight",
+      "topVolume": "low",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "spacious",
         "concentrated"
@@ -577,12 +642,17 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "philtrum_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "앞·옆머리를 짧고 균일하게 잘라, 뜨는 옆선과 어수선한 윤곽을 단정하게 정돈합니다.",
+    "orderSummary": {
+      "topLength": "이마 1/2~2/3 지점",
+      "sideLength": "6~9mm 상고",
+      "permOrTexture": "크롭 질감·다운펌"
     }
   },
   {
@@ -651,8 +721,13 @@
       "뒷머리: 목선 덮되 뭉치지 않게 가볍게",
       "다운펌: 선택"
     ],
-    "femaleAppealPoint": "귀와 목선을 따라 흐르는 결이 여유롭고 분위기 있는 인상 연출",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "wide",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": false,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -661,12 +736,17 @@
         "angular",
         "balanced"
       ],
-      "browOpenBenefit": "balanced",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "chin_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "add_width"
+      ]
+    },
+    "visualChangePoint": "관자놀이~귀를 지나 뒤로 흐르는 긴 옆선으로, 도드라지는 광대·턱 각을 부드럽게 감쌉니다.",
+    "orderSummary": {
+      "topLength": "코끝~광대선 레이어",
+      "sideLength": "귀 위 덮는 기장",
+      "permOrTexture": "뒤로 흐르는 리프펌"
     }
   },
   {
@@ -735,8 +815,13 @@
       "뒷머리: 볼륨 살린 자연스러운 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "과하지 않은 굵은 볼륨으로 친근하고 훈훈한 데일리 룩 완성",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "wide",
+      "topVolume": "high",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": false,
+      "goodForThinHair": true,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -745,12 +830,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "philtrum_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "add_width"
+      ]
+    },
+    "visualChangePoint": "윗·안쪽 모발에 불규칙한 컬 방향을 넣어, 가라앉는 정수리와 밋밋한 옆 볼륨을 채웁니다.",
+    "orderSummary": {
+      "topLength": "눈썹 덮는 여유 기장",
+      "sideLength": "9~12mm 정리",
+      "permOrTexture": "S컬 쉐도우펌"
     }
   },
   {
@@ -819,8 +909,13 @@
       "뒷머리: 뜨지 않게 정리한 상고",
       "다운펌: 권장"
     ],
-    "femaleAppealPoint": "가벼운 텍스처가 살아있어 스타일링에 신경 쓴 센스 있는 느낌",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "balanced",
+      "topVolume": "high",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": false,
+      "goodForThinHair": true,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -829,12 +924,17 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "philtrum_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "balanced"
+      ]
+    },
+    "visualChangePoint": "거친 스핀 컬을 윗머리 전체에 교차 배치해, 평면적인 두상에 입체적인 굴곡을 만듭니다.",
+    "orderSummary": {
+      "topLength": "눈썹선~눈 위 기장",
+      "sideLength": "9~12mm 정리",
+      "permOrTexture": "스핀스왈로 믹스"
     }
   },
   {
@@ -903,8 +1003,13 @@
       "뒷머리: 깔끔하게 올린 상고/테이퍼",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "이마를 시원하게 드러내 믿음직하고 젠틀한 수트핏 강조",
     "matchProfile": {
+      "foreheadExposure": "open",
+      "sideVolume": "tight",
+      "topVolume": "medium",
+      "helpsMidFace": "lengthen",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -914,11 +1019,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
-        "balanced"
-      ],
-      "sideVolumeRole": "press"
+        "balanced",
+        "chin_emphasized"
+      ]
+    },
+    "visualChangePoint": "이마 전체를 열고 윗머리를 뒤로 넘겨, 시선을 얼굴 중앙과 턱선 윤곽에 직선으로 모읍니다.",
+    "orderSummary": {
+      "topLength": "뒤로 넘기는 중간 기장",
+      "sideLength": "3~6mm 페이드",
+      "permOrTexture": "포마드·옆 다운펌"
     }
   },
   {
@@ -986,8 +1097,13 @@
       "뒷머리: 목선 가볍게 정리 (세미 상고)",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "옆머리를 눌러 깔끔하고 단정한 느낌에 세련된 포인트 추가",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "tight",
+      "topVolume": "high",
+      "helpsMidFace": "lengthen",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -996,12 +1112,17 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "chin_emphasized"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "짧은 앞머리 끝을 가볍게 세워 이마를 반쯤 열어, 옆선을 누르고 세로 축을 또렷이 잡습니다.",
+    "orderSummary": {
+      "topLength": "눈썹 위~눈썹선",
+      "sideLength": "6~9mm 슬림 상고",
+      "permOrTexture": "거친 레이어·다운펌"
     }
   },
   {
@@ -1069,8 +1190,13 @@
       "뒷머리: 뒷통수 볼륨 살린 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "자연스러운 가닥 질감으로 꾸미지 않은 듯 깔끔한 호감형 인상",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "balanced",
+      "topVolume": "medium",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -1079,12 +1205,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "philtrum_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "balanced"
+      ]
+    },
+    "visualChangePoint": "앞머리에 얇은 층과 가닥 틈을 내어 눈썹 위를 덮어, 무거운 덩어리감 없이 시선을 분산합니다.",
+    "orderSummary": {
+      "topLength": "눈썹~눈썹 아래 층",
+      "sideLength": "9~12mm 연결",
+      "permOrTexture": "슬라이싱 텍스처"
     }
   },
   {
@@ -1152,8 +1283,13 @@
       "뒷머리: 깔끔하고 짧은 상고",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "깔끔한 옆선과 활동적인 탑 볼륨으로 건강하고 듬직한 느낌",
     "matchProfile": {
+      "foreheadExposure": "open",
+      "sideVolume": "tight",
+      "topVolume": "high",
+      "helpsMidFace": "lengthen",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -1162,11 +1298,16 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "옆머리를 짧게 붙이고 중앙 탑으로 모발을 모아, 시선을 얼굴 정중앙 상단으로 끌어올립니다.",
+    "orderSummary": {
+      "topLength": "중앙 4~6cm 그라데이션",
+      "sideLength": "6mm 내외 연결",
+      "permOrTexture": "숏 텍스처·다운펌"
     }
   },
   {
@@ -1235,8 +1376,13 @@
       "뒷머리: 목선 덮는 레이어드 기장",
       "다운펌: 선택"
     ],
-    "femaleAppealPoint": "부드러운 웨이브가 개성과 자유로운 감성을 자연스럽게 부각",
     "matchProfile": {
+      "foreheadExposure": "covered",
+      "sideVolume": "wide",
+      "topVolume": "high",
+      "helpsMidFace": "shorten",
+      "goodForThickHair": false,
+      "goodForThinHair": true,
       "goodForOccupancy": [
         "spacious"
       ],
@@ -1244,12 +1390,17 @@
         "angular",
         "balanced"
       ],
-      "browOpenBenefit": "cover",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "chin_emphasized",
         "philtrum_emphasized"
-      ],
-      "sideVolumeRole": "add_width"
+      ]
+    },
+    "visualChangePoint": "뿌리부터 굵은 웨이브를 양옆으로 넓게 펼쳐, 좁은 두상과 빈 외곽 여백을 탄력 있게 채웁니다.",
+    "orderSummary": {
+      "topLength": "눈 아래~코선 기장",
+      "sideLength": "12mm 이상 유지",
+      "permOrTexture": "뿌리 히피 웨이브"
     }
   },
   {
@@ -1317,8 +1468,13 @@
       "뒷머리: 단정한 볼륨 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "안쪽으로 감기는 앞머리 곡선이 로맨틱하고 정돈된 인상 연출",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "balanced",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": false,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "balanced",
         "spacious"
@@ -1328,12 +1484,17 @@
         "balanced",
         "angular"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced",
         "chin_emphasized"
-      ],
-      "sideVolumeRole": "balanced"
+      ]
+    },
+    "visualChangePoint": "한쪽 앞머리를 이마 안쪽으로 둥글게 말아 내려, 시선 흐름을 부드럽게 꺾어 균형을 나눕니다.",
+    "orderSummary": {
+      "topLength": "눈썹~눈 위 C컬",
+      "sideLength": "9~12mm 투블럭",
+      "permOrTexture": "쉼표 C컬·다운펌"
     }
   },
   {
@@ -1402,8 +1563,13 @@
       "뒷머리: 뒷머리(네이프) 목선 따라 길게 유지",
       "다운펌: 필수"
     ],
-    "femaleAppealPoint": "슬림한 옆선과 목선 연결이 트렌디하고 센스 있는 분위기 강조",
     "matchProfile": {
+      "foreheadExposure": "semi",
+      "sideVolume": "tight",
+      "topVolume": "medium",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": false,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "spacious",
         "balanced"
@@ -1412,12 +1578,17 @@
         "angular",
         "balanced"
       ],
-      "browOpenBenefit": "balanced",
+      "browOpenBenefit": false,
       "balancesLowerThird": [
         "chin_emphasized",
         "balanced"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "귀 위 옆선은 바짝 누르고 뒷머리는 목선까지 내려, 턱선과 목의 경계를 자연스럽게 연결합니다.",
+    "orderSummary": {
+      "topLength": "눈썹선 텍스처",
+      "sideLength": "6~9mm 귀 위 정리",
+      "permOrTexture": "옆 다운펌·네이프 유지"
     }
   },
   {
@@ -1485,8 +1656,13 @@
       "뒷머리: 짧고 단단한 상고",
       "다운펌: 뜨면 권장"
     ],
-    "femaleAppealPoint": "이목구비가 또렷해 보이고 군더더기 없이 청결한 첫인상",
     "matchProfile": {
+      "foreheadExposure": "open",
+      "sideVolume": "tight",
+      "topVolume": "low",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated",
         "balanced"
@@ -1495,11 +1671,16 @@
         "curved",
         "balanced"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "옆을 얇게 페이드하고 윗머리를 짧게 세워, 이목구비와 두상 윤곽을 군더더기 없이 드러냅니다.",
+    "orderSummary": {
+      "topLength": "윗머리 2~4cm",
+      "sideLength": "3~6mm 페이드",
+      "permOrTexture": "직모 뜨면 다운펌"
     }
   },
   {
@@ -1568,8 +1749,13 @@
       "뒷머리: 자연스러운 테이퍼드/페이드",
       "다운펌: 불필요"
     ],
-    "femaleAppealPoint": "담백하고 미니멀한 실루엣으로 선명하고 남자다운 매력 강조",
     "matchProfile": {
+      "foreheadExposure": "open",
+      "sideVolume": "tight",
+      "topVolume": "low",
+      "helpsMidFace": "neutral",
+      "goodForThickHair": true,
+      "goodForThinHair": false,
       "goodForOccupancy": [
         "concentrated"
       ],
@@ -1577,11 +1763,16 @@
         "curved",
         "angular"
       ],
-      "browOpenBenefit": "open",
+      "browOpenBenefit": true,
       "balancesLowerThird": [
         "balanced"
-      ],
-      "sideVolumeRole": "press"
+      ]
+    },
+    "visualChangePoint": "전체 길이를 짧고 고르게 밀어 헤어라인을 드러내, 두상과 턱선 본연의 선을 직선으로 강조합니다.",
+    "orderSummary": {
+      "topLength": "전체 6~12mm 조절",
+      "sideLength": "3~6mm 페이드",
+      "permOrTexture": "다운펌 불필요"
     }
   }
 ]

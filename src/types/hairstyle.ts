@@ -23,11 +23,22 @@ export type JawlineShape = "curved" | "balanced" | "angular";
 export type CaptureConfidence = "high" | "medium";
 
 export interface StyleMatchProfile {
+  foreheadExposure: "open" | "semi" | "covered";
+  sideVolume: "tight" | "balanced" | "wide";
+  topVolume: "low" | "medium" | "high";
+  helpsMidFace: "shorten" | "neutral" | "lengthen";
+  goodForThickHair: boolean;
+  goodForThinHair: boolean;
   goodForOccupancy: OccupancyLevel[];
   goodForJawline: JawlineShape[];
-  browOpenBenefit: "open" | "cover" | "balanced";
+  browOpenBenefit: boolean;
   balancesLowerThird: LowerThirdBalance[];
-  sideVolumeRole: "press" | "add_width" | "balanced";
+}
+
+export interface OrderSummary {
+  topLength: string;
+  sideLength: string;
+  permOrTexture: string;
 }
 
 export interface LengthSpec {
@@ -56,7 +67,8 @@ export interface Hairstyle {
   name: string;
   isTrending: boolean;
   oneLineSummary: string;
-  femaleAppealPoint: string;
+  visualChangePoint: string;
+  orderSummary: OrderSummary;
   bestFaceShapes: FaceShape[];
   avoidFaceShapes: FaceShape[];
   hairTextureFit: Record<HairTexture, FitLevel>;
